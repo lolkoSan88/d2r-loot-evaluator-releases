@@ -7,4 +7,5 @@ The program downloads `version.json` and changed files from `prices/` once a day
 - `prices/runes.json` — rune and gem values
 - other `prices/*.json` — price rules for rares, magic items, charms, jewels, bases
 
-Downloads: see Releases.
+Download and description: https://www.nexusmods.com/games/diablo2resurrected/mods/1435
+Bug reports: Nexus Bugs tab or Issues here.
