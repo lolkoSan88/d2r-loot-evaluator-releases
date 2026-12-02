@@ -24,9 +24,9 @@
  },
  "app": {
   "version": "0.1.0",
-  "notes": "First public version: affix grades, roll %, prices from Traderie trades (SC/HC, Ladder/Non-Ladder), English/Russian, editable prices, auto price updates.",
-  "size": 167102058,
-  "sha256": "bd7dbc65d0d5da043077febfdec6191c42e06a06a828d48ddb4226ac0d0bbfcc",
+  "notes": "First release",
+  "size": 167089384,
+  "sha256": "4befddcb0d4bb29f061715eb042495cc161ec84976a3faf85a89e912a0c2719a",
   "url": "https://github.com/lolkoSan88/d2r-loot-evaluator-releases/releases/download/v0.1.0/D2R_Loot_Evaluator_update.zip"
  }
 }
