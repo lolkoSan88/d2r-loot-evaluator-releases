@@ -1,0 +1,110 @@
+{
+ "_comment": "Цены рар колец и амулетов (PC/SC/NL), ОЦЕНКА по общим правилам комьюнити: +2 к скиллам и FCR главные (Blizzard forum: 2 скилла + FCR 17 амулет - предложения 30+ Ist), резисты/жизнь/MF добавляют. Первая подходящая запись сверху вниз. Ключи: skills = макс(tab_skills, all_skills). Правь здесь.",
+ "amulet": [
+  {
+   "name": "Amulet 2 skills + 20 FCR",
+   "requires": {
+    "skills": 2,
+    "fcr": 20
+   },
+   "price_text": "30-60 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Amulet 2 skills + 10 FCR",
+   "requires": {
+    "skills": 2,
+    "fcr": 10
+   },
+   "price_text": "10-30 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Amulet 2 skills + res/life/MF",
+   "requires": {
+    "skills": 2
+   },
+   "any_of": {
+    "all_res": 10,
+    "life": 30,
+    "mf": 15,
+    "fire_res": 20,
+    "cold_res": 20,
+    "lightning_res": 20,
+    "poison_res": 20
+   },
+   "price_text": "3-10 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Amulet 2 skills",
+   "requires": {
+    "skills": 2
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Amulet 1 all skills",
+   "requires": {
+    "all_skills": 1
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  }
+ ],
+ "ring": [
+  {
+   "name": "Ring 10 FCR + life + res",
+   "requires": {
+    "fcr": 10,
+    "life": 30
+   },
+   "any_of": {
+    "all_res": 10,
+    "fire_res": 20,
+    "cold_res": 20,
+    "lightning_res": 20,
+    "poison_res": 20
+   },
+   "price_text": "3-8 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Ring 10 FCR",
+   "requires": {
+    "fcr": 10
+   },
+   "price_text": "5-14 PA",
+   "tier_level": 1
+  }
+ ],
+ "ring_points": {
+  "_comment": "Баллы жёлтого/крафт кольца (гайд Blizzard forum «General guide to Ring valuation», 2023): стат/идеал * вес, не больше веса; каждый одиночный резист отдельно. <4 баллов = мусор. Без 10 FCR (мили-кольцо) цена на ступень ниже. Цены в PA/Ist — ОЦЕНКА для NL (в гайде 2023 цены в Jah, с тех пор PvM-кольца сильно подешевели). Правь здесь.",
+  "max": {
+   "fcr": [10, 1],
+   "strength": [20, 1],
+   "dexterity": [15, 1],
+   "life": [40, 1],
+   "mana": [90, 1],
+   "attack_rating": [120, 1],
+   "life_regen": [9, 1],
+   "all_res": [11, 1],
+   "fire_res": [30, 1],
+   "cold_res": [30, 1],
+   "lightning_res": [30, 1],
+   "poison_res": [30, 1],
+   "min_damage": [9, 1],
+   "life_leech": [9, 0.75],
+   "mana_leech": [6, 0.75]
+  },
+  "melee_step": 0.5,
+  "tiers": [
+   {"min": 6.0, "name": "топ-кольцо", "price_text": "30+ Ist", "tier_level": 2},
+   {"min": 5.5, "name": "элитное кольцо", "price_text": "15-30 Ist", "tier_level": 2},
+   {"min": 5.0, "name": "отличное кольцо", "price_text": "8-15 Ist", "tier_level": 2},
+   {"min": 4.5, "name": "хорошее кольцо", "price_text": "3-8 Ist", "tier_level": 1},
+   {"min": 4.0, "name": "ходовое кольцо", "price_text": "1-3 Ist", "tier_level": 1}
+  ]
+ }
+}

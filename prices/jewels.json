@@ -1,0 +1,168 @@
+{
+  "magic_rules": [
+    {
+      "name": "35-40% ED / 15% IAS",
+      "requires": { "enhanced_damage": 35, "ias": 15 },
+      "max_values": { "enhanced_damage": 40, "ias": 15 },
+      "base_score": 9.3,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "25-34% ED / 15% IAS",
+      "requires": { "enhanced_damage": 25, "ias": 15 },
+      "max_values": { "enhanced_damage": 34, "ias": 15 },
+      "base_score": 8.4,
+      "rune_value": "VEX - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "15% ED / 15% IAS (LLD / Mid)",
+      "requires": { "enhanced_damage": 15, "ias": 15 },
+      "max_values": { "enhanced_damage": 24, "ias": 15 },
+      "base_score": 7.5,
+      "rune_value": "IST - GUL",
+      "tier_level": 1
+    },
+    {
+      "name": "13-15 All Res / 15% IAS",
+      "requires": { "all_res": 13, "ias": 15 },
+      "max_values": { "all_res": 15, "ias": 15 },
+      "base_score": 9.2,
+      "rune_value": "BER - JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "26-30% Fire Res / 15% IAS (Andy's)",
+      "requires": { "fire_res": 26, "ias": 15 },
+      "max_values": { "fire_res": 30, "ias": 15 },
+      "base_score": 8.8,
+      "rune_value": "LO - JAH",
+      "tier_level": 2
+    },
+    {
+      "name": "20-25% Fire Res / 15% IAS",
+      "requires": { "fire_res": 20, "ias": 15 },
+      "max_values": { "fire_res": 25, "ias": 15 },
+      "base_score": 7.6,
+      "rune_value": "IST - VEX",
+      "tier_level": 1
+    },
+    {
+      "name": "31-40% ED / 11-15 Max Dmg",
+      "requires": { "enhanced_damage": 31, "max_damage": 11 },
+      "max_values": { "enhanced_damage": 40, "max_damage": 15 },
+      "base_score": 8.7,
+      "rune_value": "LO - JAH",
+      "tier_level": 2
+    },
+    {
+      "name": "31-40% ED / Str, Dex, Life or -15% Req",
+      "requires": { "enhanced_damage": 31 },
+      "any_suffix": { "strength": 7, "dexterity": 7, "life": 15, "req_minus": 15, "fhr": 7 },
+      "max_values": { "enhanced_damage": 40 },
+      "base_score": 7.5,
+      "rune_value": "IST - VEX",
+      "tier_level": 1
+    },
+    {
+      "name": "13-15 All Res / -15% Req",
+      "requires": { "all_res": 13, "req_minus": 15 },
+      "max_values": { "all_res": 15, "req_minus": 15 },
+      "base_score": 8.6,
+      "rune_value": "LO - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "13-15 All Res / Life, FHR or Stat",
+      "requires": { "all_res": 13 },
+      "any_suffix": { "life": 15, "fhr": 7, "strength": 7, "dexterity": 7 },
+      "max_values": { "all_res": 15 },
+      "base_score": 7.8,
+      "rune_value": "IST - LO",
+      "tier_level": 1
+    },
+    {
+      "name": "+3 MAEK / 15% IAS or -15% Req",
+      "requires": { "maek": 3 },
+      "any_suffix": { "ias": 15, "req_minus": 15, "fhr": 7 },
+      "max_values": { "maek": 3 },
+      "base_score": 8.2,
+      "rune_value": "VEX - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "24-30 Max Damage (LLD / PvP)",
+      "requires": { "max_damage": 24 },
+      "max_values": { "max_damage": 30 },
+      "base_score": 7.6,
+      "rune_value": "IST - LO",
+      "tier_level": 1
+    },
+    {
+      "name": "15% IAS + Useful Prefix",
+      "requires": { "ias": 15 },
+      "any_prefix": { "all_res": 8, "cold_res": 20, "lightning_res": 20, "poison_res": 20, "attack_rating": 60, "mana": 15, "maek": 2 },
+      "max_values": { "ias": 15 },
+      "base_score": 7.2,
+      "rune_value": "UM - IST",
+      "tier_level": 1
+    },
+    {
+      "name": "15 All Resistances (Clean)",
+      "requires": { "all_res": 15 },
+      "max_values": { "all_res": 15 },
+      "base_score": 7.1,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "40% Enhanced Damage (Clean)",
+      "requires": { "enhanced_damage": 40 },
+      "max_values": { "enhanced_damage": 40 },
+      "base_score": 7.0,
+      "rune_value": "UM",
+      "tier_level": 1
+    }
+  ],
+  "rare_good_mods": {
+    "fhr": 7,
+    "req_minus": 15,
+    "strength": 6,
+    "dexterity": 6,
+    "life": 12,
+    "all_res": 8,
+    "fire_res": 20,
+    "cold_res": 20,
+    "lightning_res": 20,
+    "enhanced_damage": 22,
+    "max_damage": 9,
+    "min_damage": 6,
+    "attack_rating": 40,
+    "maek": 3,
+    "dtm": 10
+  },
+  "self_use_weights": {
+    "ias": 4.5,
+    "all_res": 0.42,
+    "enhanced_damage": 0.15,
+    "max_damage": 0.35,
+    "min_damage": 0.40,
+    "req_minus": 3.5,
+    "fhr": 0.55,
+    "strength": 0.55,
+    "dexterity": 0.55,
+    "life": 0.25,
+    "mana": 0.15,
+    "maek": 1.6,
+    "fire_res": 0.16,
+    "cold_res": 0.15,
+    "lightning_res": 0.15,
+    "poison_res": 0.10,
+    "attack_rating": 0.04,
+    "lightning_damage_max": 0.03,
+    "gold_find": 0.08,
+    "mf": 0.35,
+    "defense": 0.03
+  }
+}

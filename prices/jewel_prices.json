@@ -1,0 +1,315 @@
+{
+ "_comment": "Ходовые комбинации джюэлов (PC / Softcore / Non-Ladder). Первая подходящая запись сверху (от конкретной к общей); requires - минимумы статов, any_of - достаточно любого. price_text - ≈ цена (Ist/PA/руны). Основной источник: Fextralife «Rune and Item Values» (в Ist; 1 HR ≈ 12-14 Ist), плюс темы Blizzard-форума; НЕ разделено на ladder/non-ladder, часть строк оценочная. Правь здесь, перезапуск оверлея.",
+ "jewel": [
+  {
+   "name": "15% IAS + 40% ED",
+   "requires": {
+    "ias": 15,
+    "enhanced_damage": 40
+   },
+   "price_text": "30-50 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x50 Ist; Blizzard forum: 2-5 HR"
+  },
+  {
+   "name": "15% IAS + 38-39% ED",
+   "requires": {
+    "ias": 15,
+    "enhanced_damage": 38
+   },
+   "price_text": "10-14 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: 39 ED = 14 Ist; forum: 15/38 Ohm-Lo (HC)"
+  },
+  {
+   "name": "15% IAS + 35-37% ED",
+   "requires": {
+    "ias": 15,
+    "enhanced_damage": 35
+   },
+   "price_text": "8-12 Ist",
+   "tier_level": 2,
+   "note": "Fextralife Rune and Item Values; оценка"
+  },
+  {
+   "name": "15% IAS + 30-34% ED",
+   "requires": {
+    "ias": 15,
+    "enhanced_damage": 30
+   },
+   "price_text": "6-8 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: 30 ED = 8 Ist"
+  },
+  {
+   "name": "15% IAS + 25-29% ED",
+   "requires": {
+    "ias": 15,
+    "enhanced_damage": 25
+   },
+   "price_text": "2-4 Ist",
+   "tier_level": 1,
+   "note": "оценка"
+  },
+  {
+   "name": "15% IAS + 15% All Res",
+   "requires": {
+    "ias": 15,
+    "all_res": 15
+   },
+   "price_text": "40-60 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x60 Ist"
+  },
+  {
+   "name": "15% IAS + 13-14% All Res",
+   "requires": {
+    "ias": 15,
+    "all_res": 13
+   },
+   "price_text": "20-40 Ist",
+   "tier_level": 2,
+   "note": "Fextralife Rune and Item Values; оценка"
+  },
+  {
+   "name": "15% IAS + 15 Max Dmg",
+   "requires": {
+    "ias": 15,
+    "max_damage": 15
+   },
+   "price_text": "10-25 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x10 Ist (perfect x25)"
+  },
+  {
+   "name": "15% IAS + 27-30% Fire Res",
+   "requires": {
+    "ias": 15
+   },
+   "any_of": {
+    "fire_res": 27
+   },
+   "price_text": "25-50 Ist",
+   "tier_level": 2,
+   "note": "Fextralife Rune and Item Values; оценка"
+  },
+  {
+   "name": "15% IAS + 30% Cold/Light Res",
+   "requires": {
+    "ias": 15
+   },
+   "any_of": {
+    "cold_res": 30,
+    "lightning_res": 30
+   },
+   "price_text": "4-5 Ist",
+   "tier_level": 2,
+   "note": "Fextralife Rune and Item Values; оценка"
+  },
+  {
+   "name": "15% IAS + 26-30% Res",
+   "requires": {
+    "ias": 15
+   },
+   "any_of": {
+    "fire_res": 26,
+    "cold_res": 26,
+    "lightning_res": 26,
+    "poison_res": 26
+   },
+   "price_text": "6-14 PA",
+   "tier_level": 1,
+   "note": "оценка"
+  },
+  {
+   "name": "15% IAS + 20-25% single Res",
+   "requires": {
+    "ias": 15
+   },
+   "any_of": {
+    "fire_res": 20,
+    "cold_res": 20,
+    "lightning_res": 20,
+    "poison_res": 20
+   },
+   "price_text": "1-8 Ist",
+   "tier_level": 1,
+   "note": "Fextralife: 20 Fire/15 IAS x1 Ist (perfect x8)"
+  },
+  {
+   "name": "15% IAS + 10-14 Max Dmg / 10-12% All Res",
+   "requires": {
+    "ias": 15
+   },
+   "any_of": {
+    "max_damage": 10,
+    "all_res": 10
+   },
+   "price_text": "4-8 PA",
+   "tier_level": 1,
+   "note": "оценка"
+  },
+  {
+   "name": "15% All Res + 15-20 Life",
+   "requires": {
+    "all_res": 15,
+    "life": 15
+   },
+   "price_text": "20-45 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x45 Ist"
+  },
+  {
+   "name": "15% All Res + 9 Str/Dex",
+   "requires": {
+    "all_res": 15
+   },
+   "any_of": {
+    "strength": 9,
+    "dexterity": 9
+   },
+   "price_text": "15-20 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x20 Ist"
+  },
+  {
+   "name": "15% All Res + 7% FHR",
+   "requires": {
+    "all_res": 15,
+    "fhr": 7
+   },
+   "price_text": "5-6 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x6 Ist"
+  },
+  {
+   "name": "15% All Res + -15% Req",
+   "requires": {
+    "req_minus": 15,
+    "all_res": 15
+   },
+   "price_text": "5-6 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x6 Ist"
+  },
+  {
+   "name": "-15% Req + 13-14% All Res",
+   "requires": {
+    "req_minus": 15,
+    "all_res": 13
+   },
+   "price_text": "2-4 Ist",
+   "tier_level": 2,
+   "note": "оценка"
+  },
+  {
+   "name": "40% ED + 15 Max Dmg",
+   "requires": {
+    "enhanced_damage": 40,
+    "max_damage": 15
+   },
+   "price_text": "5-8 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: x6 Ist"
+  },
+  {
+   "name": "40% ED + 9 Str/Dex",
+   "requires": {
+    "enhanced_damage": 40
+   },
+   "any_of": {
+    "strength": 9,
+    "dexterity": 9
+   },
+   "price_text": "6-7 Ist",
+   "tier_level": 2,
+   "note": "Fextralife: 7/6 Ist"
+  },
+  {
+   "name": "39-40% ED + FHR/-15% Req",
+   "requires": {
+    "enhanced_damage": 39
+   },
+   "any_of": {
+    "fhr": 7,
+    "req_minus": 15
+   },
+   "price_text": "2-4 Ist",
+   "tier_level": 1,
+   "note": "Fextralife: 3 Ist (39 ED = 2 Ist)"
+  },
+  {
+   "name": "30-39% ED + 15 Max Dmg",
+   "requires": {
+    "enhanced_damage": 30,
+    "max_damage": 15
+   },
+   "price_text": "2-4 Ist",
+   "tier_level": 1,
+   "note": "forum: 30/15 «минимум 4 Ist»"
+  },
+  {
+   "name": "15% All Res",
+   "requires": {
+    "all_res": 15
+   },
+   "price_text": "Mal",
+   "tier_level": 1,
+   "note": "Fextralife: x1 Mal"
+  },
+  {
+   "name": "15% IAS",
+   "requires": {
+    "ias": 15
+   },
+   "price_text": "3-6 PA",
+   "tier_level": 1,
+   "note": "оценка"
+  },
+  {
+   "name": "40% ED",
+   "requires": {
+    "enhanced_damage": 40
+   },
+   "price_text": "Mal-Ist",
+   "tier_level": 1,
+   "note": "Fextralife: Um-Mal (perfect 1-1.5 Ist)"
+  }
+ ],
+ "facet": {
+  "_comment": "Rainbow Facet: цена по варианту (стихия x Die/Level-up) и ролл -3..-5 / +3..+5. perfect = -5/+5 (оба), иначе normal. Источник Fextralife Rune and Item Values (PC); Fire Die на странице нет - оценка.",
+  "fire_levelup": {
+   "normal": "Pul-Ist",
+   "perfect": "2-3 Ist"
+  },
+  "fire_death": {
+   "normal": "Pul-Ist",
+   "perfect": "3-6 Ist",
+   "estimated": true
+  },
+  "cold_levelup": {
+   "normal": "Pul-Ist",
+   "perfect": "4-7 Ist"
+  },
+  "cold_death": {
+   "normal": "Pul-1.5 Ist",
+   "perfect": "8-10 Ist"
+  },
+  "lightning_levelup": {
+   "normal": "Um-3 Ist",
+   "perfect": "10-14 Ist"
+  },
+  "lightning_death": {
+   "normal": "Um-4 Ist",
+   "perfect": "14-18 Ist"
+  },
+  "poison_levelup": {
+   "normal": "Lem-Pul",
+   "perfect": "1-2 Ist"
+  },
+  "poison_death": {
+   "normal": "Pul-Um",
+   "perfect": "Mal-2.5 Ist"
+  }
+ }
+}

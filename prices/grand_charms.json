@@ -1,0 +1,236 @@
+{
+  "rules": [
+    {
+      "name": "Top Skiller + 36-45 Life",
+      "requires": {
+        "top_skiller": 1,
+        "life": 36
+      },
+      "max_values": {
+        "life": 45
+      },
+      "base_score": 9.3,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "Top Skiller + 26-35 Life",
+      "requires": {
+        "top_skiller": 1,
+        "life": 26
+      },
+      "max_values": {
+        "life": 35
+      },
+      "base_score": 8.6,
+      "rune_value": "LO - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "Top Skiller + 12% FHR",
+      "requires": {
+        "top_skiller": 1,
+        "fhr": 12
+      },
+      "max_values": {
+        "fhr": 12
+      },
+      "base_score": 8.5,
+      "rune_value": "LO - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "Top Skiller + 12-25 Life",
+      "requires": {
+        "top_skiller": 1,
+        "life": 12
+      },
+      "max_values": {
+        "life": 25
+      },
+      "base_score": 7.8,
+      "rune_value": "IST - VEX",
+      "tier_level": 1
+    },
+    {
+      "name": "Top Skiller + 7% FRW / Stat / 35+ GF",
+      "requires": {
+        "top_skiller": 1
+      },
+      "any_suffix": {
+        "frw": 7,
+        "strength": 6,
+        "dexterity": 6,
+        "gold_find": 35
+      },
+      "max_values": {},
+      "base_score": 7.7,
+      "rune_value": "IST - LO",
+      "tier_level": 1
+    },
+    {
+      "name": "Top Skiller (Clean)",
+      "requires": {
+        "top_skiller": 1
+      },
+      "max_values": {},
+      "base_score": 7.1,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "Mid Skiller + 35-45 Life",
+      "requires": {
+        "tab_skills": 1,
+        "life": 35
+      },
+      "max_values": {
+        "life": 45
+      },
+      "base_score": 8.2,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "Mid Skiller + 20-34 Life / FHR / FRW / GF",
+      "requires": {
+        "tab_skills": 1
+      },
+      "any_suffix": {
+        "life": 20,
+        "fhr": 12,
+        "frw": 7,
+        "gold_find": 35
+      },
+      "max_values": {
+        "life": 34
+      },
+      "base_score": 7.2,
+      "rune_value": "UM - IST",
+      "tier_level": 1
+    },
+    {
+      "name": "10 Max / AR / 35-45 Life",
+      "requires": {
+        "max_damage": 10,
+        "attack_rating": 60,
+        "life": 35
+      },
+      "max_values": {
+        "max_damage": 10,
+        "attack_rating": 76,
+        "life": 45
+      },
+      "base_score": 9.2,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "10 Max / AR / 20-34 Life",
+      "requires": {
+        "max_damage": 10,
+        "attack_rating": 55,
+        "life": 20
+      },
+      "max_values": {
+        "max_damage": 10,
+        "attack_rating": 76,
+        "life": 34
+      },
+      "base_score": 8.4,
+      "rune_value": "LO - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "10 Max / AR / FHR, FRW or Stat",
+      "requires": {
+        "max_damage": 10,
+        "attack_rating": 55
+      },
+      "any_suffix": {
+        "fhr": 12,
+        "frw": 7,
+        "strength": 6,
+        "dexterity": 6,
+        "gold_find": 35
+      },
+      "max_values": {
+        "attack_rating": 76
+      },
+      "base_score": 8.0,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "10 Max / 65+ AR (Clean)",
+      "requires": {
+        "max_damage": 10,
+        "attack_rating": 65
+      },
+      "max_values": {
+        "attack_rating": 76
+      },
+      "base_score": 7.1,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "15 All Res + 35-45 Life",
+      "requires": {
+        "all_res": 15,
+        "life": 35
+      },
+      "max_values": {
+        "life": 45
+      },
+      "base_score": 8.5,
+      "rune_value": "LO - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "15 All Res + Life / FHR / FRW / GF",
+      "requires": {
+        "all_res": 15
+      },
+      "any_suffix": {
+        "life": 20,
+        "fhr": 12,
+        "frw": 7,
+        "gold_find": 35
+      },
+      "max_values": {
+        "life": 34
+      },
+      "base_score": 7.6,
+      "rune_value": "IST - VEX",
+      "tier_level": 1
+    },
+    {
+      "name": "15 All Res (Clean)",
+      "requires": {
+        "all_res": 15
+      },
+      "max_values": {},
+      "base_score": 7.0,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    }
+  ],
+  "self_use_weights": {
+    "tab_skills": 6.2,
+    "all_res": 0.44,
+    "max_damage": 0.55,
+    "attack_rating": 0.03,
+    "life": 0.14,
+    "mana": 0.08,
+    "fhr": 0.35,
+    "frw": 0.5,
+    "gold_find": 0.14,
+    "cold_res": 0.18,
+    "fire_res": 0.18,
+    "lightning_res": 0.18,
+    "poison_res": 0.12,
+    "strength": 0.3,
+    "dexterity": 0.3
+  }
+}

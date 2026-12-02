@@ -1,0 +1,41 @@
+{
+ "_comment": "Материалы (вкладка Materials). price - текст для плашки, PC/SC/Non-Ladder; пусто = цены нет. Правь здесь. Worldstone Shard: любой с приставкой (Western/Eastern...) находится по слову worldstone. Цена ключа выведена из Key Set (3 ключа) ~ 1 Ist = 14 PA, т.е. ~5 PA за ключ; поправь, если знаешь точнее. Эссенции все ~Mal (5.5 PA): у магазинов цены одинаковые с Festering. Worldstone Shard ~5-8 Ist: по магазину Northern ~0.65 от Deep/Eastern.",
+ "materials": [
+  {
+   "name": "Key of Terror",
+   "price": "~5 PA"
+  },
+  {
+   "name": "Key of Hate",
+   "price": "~5 PA"
+  },
+  {
+   "name": "Key of Destruction",
+   "price": "~5 PA"
+  },
+  {
+   "name": "Token of Absolution",
+   "price": "~1 Ist"
+  },
+  {
+   "name": "Twisted Essence of Suffering",
+   "price": "~5.5 PA"
+  },
+  {
+   "name": "Charged Essence of Hatred",
+   "price": "~5.5 PA"
+  },
+  {
+   "name": "Burning Essence of Terror",
+   "price": "~5.5 PA"
+  },
+  {
+   "name": "Festering Essence of Destruction",
+   "price": "~5.5 PA"
+  },
+  {
+   "name": "Worldstone Shard",
+   "price": "~5-8 Ist"
+  }
+ ]
+}

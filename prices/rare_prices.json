@@ -1,0 +1,431 @@
+{
+ "_comment": "Ценные ЖЁЛТЫЕ вещи (кроме колец и амулетов: они в jewelry_prices.json), PC/SC/NL. ОЦЕНКА по правилам комьюнити (форум Blizzard, almarsguides, листинги продавцов 2025-26), не Traderie: правь цены здесь. Формат как magic_prices.json. Доп. ключи: skills = max(tab_skills, class_skills, all_skills); res_n20 = сколько резистов (fire/cold/light/poison) от 20% (All Res считается в каждый). Короны: +2 к классу (class_skills) дороже +2 к ветке (tab_skills). single: одиночные навыки класса {«имя навыка»: минимум} (staffmods на классовых вещах, +1..+3). 25.11: цены корон — по сделкам Traderie (снимок 23-25.11).",
+ "rules": [
+  {
+   "name": "Trap claw 3 LS + 3 DS",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "single": {
+    "Lightning Sentry": 3,
+    "Death Sentry": 3
+   },
+   "price_text": "1-5 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "BO helm 3 BO",
+   "types": [
+    "phlm"
+   ],
+   "single": {
+    "Battle Orders": 3
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Enchant orb 3 Enchant",
+   "types": [
+    "orb"
+   ],
+   "single": {
+    "Enchant": 3
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "LF javelin 3 LF",
+   "types": [
+    "ajav",
+    "jave"
+   ],
+   "single": {
+    "Lightning Fury": 3
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 2 class + 20 FCR + 30 FRW + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20,
+    "frw": 30,
+    "sockets": 2
+   },
+   "price_text": "10-25 Jah",
+   "tier_level": 3
+  },
+  {
+   "name": "Circlet caster: 2 class + 20 FCR + 2os + stats",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "any_of": {
+    "all_res": 15,
+    "life": 30,
+    "strength": 15,
+    "dexterity": 15
+   },
+   "price_text": "3-20 Jah",
+   "tier_level": 3
+  },
+  {
+   "name": "Circlet caster: 2 class + 20 FCR + stats",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20
+   },
+   "any_of": {
+    "all_res": 15,
+    "life": 30,
+    "strength": 15,
+    "dexterity": 15
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet bowazon/phys: 2 class + 30 FRW + 2os + stats",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "frw": 30,
+    "sockets": 2
+   },
+   "any_of": {
+    "dexterity": 10,
+    "all_res": 10,
+    "res_n20": 2,
+    "life_leech": 3,
+    "strength": 10,
+    "life": 30
+   },
+   "price_text": "2-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet bowazon: 2 Passive + 30 FRW + 2os + stats",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "passive"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "frw": 30,
+    "sockets": 2
+   },
+   "any_of": {
+    "dexterity": 10,
+    "all_res": 10,
+    "res_n20": 2,
+    "life_leech": 3,
+    "strength": 10,
+    "life": 30
+   },
+   "price_text": "3-10 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet bowazon/phys: 2 class + 30 FRW + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "frw": 30,
+    "sockets": 2
+   },
+   "price_text": "5-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet bowazon: 2 Passive + 30 FRW + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "passive"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "frw": 30,
+    "sockets": 2
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet PvP/melee: 2 class + AR/lvl + 2os + stats",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "ar_per_level": 1,
+    "sockets": 2
+   },
+   "any_of": {
+    "strength": 10,
+    "dexterity": 10,
+    "all_res": 10,
+    "life": 30,
+    "life_leech": 3
+   },
+   "price_text": "3-20 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet PvP/melee: 2 class + AR/lvl + 2 stats",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "ar_per_level": 1
+   },
+   "min_extra": 2,
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "any_of": {
+    "strength": 20,
+    "dexterity": 15,
+    "life": 30,
+    "all_res": 15
+   }
+  },
+  {
+   "name": "Circlet 2 class skills + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 class skills + 20 FCR",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20
+   },
+   "price_text": "4-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 class skills + 30 FRW",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "frw": 30
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 2 class + 2os + 2 stats",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "sockets": 2
+   },
+   "min_extra": 2,
+   "price_text": "1-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 class skills + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "sockets": 2
+   },
+   "price_text": "8-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 2 class + All Res + stat",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "all_res": 12
+   },
+   "price_text": "8-14 PA",
+   "tier_level": 1,
+   "min_extra": 1
+  },
+  {
+   "name": "Circlet 2 tree + 20 FCR + 2os/FRW",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "fcr": 20
+   },
+   "any_of": {
+    "sockets": 2,
+    "frw": 30
+   },
+   "price_text": "6-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 tree + 20 FCR",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "fcr": 20
+   },
+   "price_text": "1-4 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Gloves 2 tree + 20 IAS + 2 mods",
+   "types": [
+    "glov"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "ias": 20
+   },
+   "min_extra": 2,
+   "price_text": "2-5 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Gloves 2 tree + 20 IAS",
+   "types": [
+    "glov"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "ias": 20
+   },
+   "price_text": "1-2 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Boots 30 FRW + tri-res",
+   "types": [
+    "boot"
+   ],
+   "requires": {
+    "frw": 30,
+    "res_n20": 3
+   },
+   "price_text": "2-5 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Boots 20+ FRW + 2 res",
+   "types": [
+    "boot"
+   ],
+   "requires": {
+    "frw": 20,
+    "res_n20": 2
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Class item 2 skills + 20 FCR",
+   "types": [
+    "orb",
+    "head",
+    "pelt",
+    "phlm",
+    "ashd",
+    "grim"
+   ],
+   "requires": {
+    "skills": 2,
+    "fcr": 20
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Class item 2 skills + 2 tree",
+   "types": [
+    "orb",
+    "head",
+    "pelt",
+    "phlm",
+    "ashd",
+    "grim",
+    "h2h",
+    "h2h2",
+    "ajav",
+    "aspe",
+    "abow"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "tab_skills": 2
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Top base 200+ ED + 30 IAS",
+   "types": [
+    "swor",
+    "axe",
+    "pole",
+    "hamm",
+    "mace",
+    "spea",
+    "h2h",
+    "h2h2",
+    "taxe",
+    "tkni",
+    "jave",
+    "ajav"
+   ],
+   "top_base": true,
+   "requires": {
+    "enhanced_damage": 200,
+    "ias": 30
+   },
+   "price_text": "1-5 Ist",
+   "tier_level": 1
+  }
+ ]
+}

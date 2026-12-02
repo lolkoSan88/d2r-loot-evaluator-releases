@@ -1,0 +1,189 @@
+{
+ "_comment": "HR = High Rune value, Jah=3.0, 1 Jah ~ 14 Ist, 1 Ist ~ 14 PA (Perfect Amethyst). Руны Ist и выше - по обменам рун на Traderie, Lem-Mal и мусорные - по курсам в PA (список Vova). Примерные цены, правь здесь.",
+ "runes": [
+  {
+   "name": "El Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Eld Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Tir Rune",
+   "hr": 0.0075
+  },
+  {
+   "name": "Nef Rune",
+   "hr": 0.0075
+  },
+  {
+   "name": "Eth Rune",
+   "hr": 0.012
+  },
+  {
+   "name": "Ith Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Tal Rune",
+   "hr": 0.0052
+  },
+  {
+   "name": "Ral Rune",
+   "hr": 0.0165
+  },
+  {
+   "name": "Ort Rune",
+   "hr": 0.0045
+  },
+  {
+   "name": "Thul Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Amn Rune",
+   "hr": 0.0105
+  },
+  {
+   "name": "Sol Rune",
+   "hr": 0.0075
+  },
+  {
+   "name": "Shael Rune",
+   "hr": 0.0052
+  },
+  {
+   "name": "Dol Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Hel Rune",
+   "hr": 0.018
+  },
+  {
+   "name": "Io Rune",
+   "hr": 0.0075
+  },
+  {
+   "name": "Lum Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Ko Rune",
+   "hr": 0.006
+  },
+  {
+   "name": "Fal Rune",
+   "hr": 0.0195
+  },
+  {
+   "name": "Lem Rune",
+   "hr": 0.045
+  },
+  {
+   "name": "Pul Rune",
+   "hr": 0.0562
+  },
+  {
+   "name": "Um Rune",
+   "hr": 0.0675
+  },
+  {
+   "name": "Mal Rune",
+   "hr": 0.0825
+  },
+  {
+   "name": "Ist Rune",
+   "hr": 0.21
+  },
+  {
+   "name": "Gul Rune",
+   "hr": 0.27
+  },
+  {
+   "name": "Vex Rune",
+   "hr": 0.45
+  },
+  {
+   "name": "Ohm Rune",
+   "hr": 0.75
+  },
+  {
+   "name": "Lo Rune",
+   "hr": 1.5
+  },
+  {
+   "name": "Sur Rune",
+   "hr": 1.6
+  },
+  {
+   "name": "Ber Rune",
+   "hr": 2.8
+  },
+  {
+   "name": "Jah Rune",
+   "hr": 3.0
+  },
+  {
+   "name": "Cham Rune",
+   "hr": 2.25
+  },
+  {
+   "name": "Zod Rune",
+   "hr": 4.0
+  }
+ ],
+ "gems": [
+  {
+   "name": "Perfect Amethyst",
+   "short": "PA",
+   "hr": 0.015
+  },
+  {
+   "name": "Flawless Amethyst",
+   "short": "FA",
+   "hr": 0.0075
+  },
+  {
+   "name": "Perfect Skull",
+   "short": "PS",
+   "hr": 0.0075
+  },
+  {
+   "name": "Perfect Ruby",
+   "short": "PR",
+   "hr": 0.0075
+  },
+  {
+   "name": "Perfect Random Gem",
+   "short": "PRG",
+   "hr": 0.0055
+  },
+  {
+   "name": "Blue Jewel",
+   "short": "BJ",
+   "hr": 0.005
+  },
+  {
+   "name": "Perfect Topaz",
+   "short": "PT",
+   "hr": 0.006
+  },
+  {
+   "name": "Perfect Emerald",
+   "short": "PE",
+   "hr": 0.006
+  },
+  {
+   "name": "Perfect Sapphire",
+   "short": "PSa",
+   "hr": 0.006
+  },
+  {
+   "name": "Perfect Diamond",
+   "short": "PD",
+   "hr": 0.0075
+  }
+ ]
+}

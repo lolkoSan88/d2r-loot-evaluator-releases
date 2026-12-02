@@ -1,0 +1,693 @@
+{
+ "_comment": "Ходовые комбинации чармов. price_text - цена текстом (PA / руны), показывается как ≈ цена; value_text - то же, но как Value; ist - число в Ist. Берётся ПЕРВАЯ подходящая запись сверху (от конкретной к общей). Источник: Gemini (ноябрь 2026, оценки, уверенность в note) + цены Vova. Правь здесь, перезапуск оверлея. _skillers_todo: скиллеры по деревьям, пока не используются (парсер не знает дерево). gheeds: цена Gheed's по MF, берётся первая запись с min_mf <= MF (сверху вниз). skillers: Grand-чармы со скиллами; kw - ключевые слова в строке скилла, подходящая запись с наибольшей суммой requires; запись без kw - общий случай.",
+ "small": [
+  {
+   "name": "5 All Res + 20 Life",
+   "requires": {
+    "all_res": 5,
+    "life": 20
+   },
+   "price_text": "20-30 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "20 Life + 11% Res",
+   "requires": {
+    "life": 20
+   },
+   "any_of": {
+    "fire_res": 11,
+    "cold_res": 11,
+    "lightning_res": 11,
+    "poison_res": 11
+   },
+   "price_text": "Lo - 2 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "3 Max Dmg + 20 AR + 20 Life (3/20/20)",
+   "requires": {
+    "max_damage": 3,
+    "attack_rating": 20,
+    "life": 20
+   },
+   "price_text": "48-100+ Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "3 Max / 15+ AR / 7% MF",
+   "requires": {
+    "max_damage": 3,
+    "attack_rating": 15,
+    "mf": 7
+   },
+   "price_text": "2-3 Ist",
+   "tier_level": 2,
+   "note": "PureDiablo: 2-3 Ist"
+  },
+  {
+   "name": "3% FRW + 3 Max Dmg + 18+ AR",
+   "requires": {
+    "frw": 3,
+    "max_damage": 3,
+    "attack_rating": 18
+   },
+   "price_text": "1-2 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "5% FHR + 3 Max Dmg + 15+ AR",
+   "requires": {
+    "fhr": 5,
+    "max_damage": 3,
+    "attack_rating": 15
+   },
+   "price_text": "Lo - Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "19+ Life + 16+ Mana (20/17)",
+   "requires": {
+    "life": 19,
+    "mana": 16
+   },
+   "price_text": "1-3 Ber",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "19+ Life + 10+ Single Res",
+   "requires": {
+    "life": 19
+   },
+   "any_of": {
+    "fire_res": 10,
+    "cold_res": 10,
+    "lightning_res": 10,
+    "poison_res": 10
+   },
+   "price_text": "Lo - 2 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "7% MF + 15+ Mana",
+   "requires": {
+    "mf": 7,
+    "mana": 15
+   },
+   "price_text": "Vex - Lo",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
+  },
+  {
+   "name": "7% MF + 10+ Single Res",
+   "requires": {
+    "mf": 7
+   },
+   "any_of": {
+    "fire_res": 10,
+    "cold_res": 10,
+    "lightning_res": 10,
+    "poison_res": 10
+   },
+   "price_text": "Ist - Ohm",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
+  },
+  {
+   "name": "5% FHR + 10+ Single Res",
+   "requires": {
+    "fhr": 5
+   },
+   "any_of": {
+    "fire_res": 10,
+    "cold_res": 10,
+    "lightning_res": 10,
+    "poison_res": 10
+   },
+   "price_text": "Vex - Lo",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
+  },
+  {
+   "name": "10% Gold Find + 5 All Res",
+   "requires": {
+    "gold_find": 10,
+    "all_res": 5
+   },
+   "price_text": "Sur - Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "3% FRW + 10+ Single Res",
+   "requires": {
+    "frw": 3
+   },
+   "any_of": {
+    "fire_res": 10,
+    "cold_res": 10,
+    "lightning_res": 10,
+    "poison_res": 10
+   },
+   "price_text": "Ist - Vex",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "7% MF + 5 All Res (7/5)",
+   "requires": {
+    "mf": 7,
+    "all_res": 5
+   },
+   "price_text": "2-4 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "5% FHR + 5 All Res (5/5)",
+   "requires": {
+    "fhr": 5,
+    "all_res": 5
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
+  },
+  {
+   "name": "3% FRW + 5 All Res (3/5)",
+   "requires": {
+    "frw": 3,
+    "all_res": 5
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
+  },
+  {
+   "name": "377+ Poison Damage",
+   "requires": {
+    "poison_damage": 377
+   },
+   "price_text": "1-5+ Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "20 Life",
+   "requires": {
+    "life": 20
+   },
+   "price_text": "3-7 PA",
+   "tier_level": 1,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "15+ Life",
+   "requires": {
+    "life": 15
+   },
+   "price_text": "Pul",
+   "tier_level": 1,
+   "note": "Blizzard-гайд: Pul"
+  },
+  {
+   "name": "11% Single Res",
+   "requires": {},
+   "any_of": {
+    "fire_res": 11,
+    "cold_res": 11,
+    "lightning_res": 11,
+    "poison_res": 11
+   },
+   "price_text": "5-10 PA",
+   "tier_level": 1,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "7% MF",
+   "requires": {
+    "mf": 7
+   },
+   "price_text": "7-14 PA",
+   "tier_level": 1,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "5 All Res",
+   "requires": {
+    "all_res": 5
+   },
+   "price_text": "1-2 Ist",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "4 All Res",
+   "requires": {
+    "all_res": 4
+   },
+   "price_text": "5-10 PA",
+   "tier_level": 1,
+   "note": "Gemini, уверенность: low"
+  }
+ ],
+ "large": [
+  {
+   "name": "6 Max Dmg + 40+ AR + 30+ Life",
+   "requires": {
+    "max_damage": 6,
+    "attack_rating": 40,
+    "life": 30
+   },
+   "price_text": "5-10 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  }
+ ],
+ "grand": [
+  {
+   "name": "10 Max Dmg + 60+ AR + 40+ Life",
+   "requires": {
+    "max_damage": 10,
+    "attack_rating": 60,
+    "life": 40
+   },
+   "price_text": "Lo - Sur",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "10 Max Dmg + 60+ AR + 30+ Life",
+   "requires": {
+    "max_damage": 10,
+    "attack_rating": 60,
+    "life": 30
+   },
+   "price_text": "Vex - Ohm",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "14 Max Dmg + 76 AR",
+   "requires": {
+    "max_damage": 14,
+    "attack_rating": 76
+   },
+   "price_text": "Lo - Sur",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "15 All Res + 45 Life",
+   "requires": {
+    "all_res": 15,
+    "life": 45
+   },
+   "price_text": "3 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  }
+ ],
+ "gheeds": [
+  {
+   "min_mf": 40,
+   "price_text": "Ist - 2 Ist",
+   "tier_level": 2,
+   "note": "40% MF: ~Ist (вики), ~2 Ist (Blizzard-гайд, розница ~2.3 Ist); оценка"
+  },
+  {
+   "min_mf": 35,
+   "price_text": "Mal - Ist",
+   "tier_level": 2,
+   "note": "35-39% MF: между низким и 40%; оценка без источника"
+  },
+  {
+   "min_mf": 0,
+   "price_text": "Lem - Um",
+   "tier_level": 1,
+   "note": "низкий ролл (20-34% MF): Lem (вики) .. Um-Mal (Blizzard-гайд); оценка"
+  }
+ ],
+ "skillers": [
+  {
+   "name": "+1 Eldritch Skills (Warlock) plain",
+   "kw": [
+    "eldritch"
+   ],
+   "requires": {},
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Eldritch Skills (Warlock) + 30+ Life",
+   "kw": [
+    "eldritch"
+   ],
+   "requires": {
+    "life": 30
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Eldritch Skills (Warlock) + 35+ Life",
+   "kw": [
+    "eldritch"
+   ],
+   "requires": {
+    "life": 35
+   },
+   "price_text": "3-5 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Eldritch Skills (Warlock) + 40+ Life",
+   "kw": [
+    "eldritch"
+   ],
+   "requires": {
+    "life": 40
+   },
+   "price_text": "6-9 Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Eldritch Skills (Warlock) + 45 Life",
+   "kw": [
+    "eldritch"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "15-20+ Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Chaos Skills (Warlock) plain",
+   "kw": [
+    "chaos"
+   ],
+   "requires": {},
+   "price_text": "Vex - 1 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Chaos Skills (Warlock) + 12% FHR",
+   "kw": [
+    "chaos"
+   ],
+   "requires": {
+    "fhr": 12
+   },
+   "price_text": "2 Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Chaos Skills (Warlock) + 45 Life",
+   "kw": [
+    "chaos"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "15-20 Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Demon Skills (Warlock) plain",
+   "kw": [
+    "demon"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Demon Skills (Warlock) + 30+ Life",
+   "kw": [
+    "demon"
+   ],
+   "requires": {
+    "life": 30
+   },
+   "price_text": "Ohm - 1 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Demon Skills (Warlock) + 40+ Life",
+   "kw": [
+    "demon"
+   ],
+   "requires": {
+    "life": 40
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Demon Skills (Warlock) + 45 Life",
+   "kw": [
+    "demon"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "5-10 Jah",
+   "tier_level": 2,
+   "note": "confidence: low"
+  },
+  {
+   "name": "+1 Paladin Combat plain",
+   "kw": [
+    "combat",
+    "paladin"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Paladin Combat + 12% FHR",
+   "kw": [
+    "combat",
+    "paladin"
+   ],
+   "requires": {
+    "fhr": 12
+   },
+   "price_text": "1-2 Jah",
+   "tier_level": 2,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Paladin Combat + 45 Life",
+   "kw": [
+    "combat",
+    "paladin"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "25-40 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Sorceress Lightning plain",
+   "kw": [
+    "lightning",
+    "sorceress"
+   ],
+   "requires": {},
+   "price_text": "2 Ist - Vex",
+   "tier_level": 1,
+   "note": "confidence: high"
+  },
+  {
+   "name": "+1 Sorceress Lightning + 45 Life",
+   "kw": [
+    "lightning",
+    "sorceress"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "20-35 Jah",
+   "tier_level": 2,
+   "note": "confidence: low"
+  },
+  {
+   "name": "+1 Sorceress Cold plain",
+   "kw": [
+    "cold",
+    "sorceress"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Sorceress Cold + 40+ Life",
+   "kw": [
+    "cold",
+    "sorceress"
+   ],
+   "requires": {
+    "life": 40
+   },
+   "price_text": "2-3 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Sorceress Fire plain",
+   "kw": [
+    "fire",
+    "sorceress"
+   ],
+   "requires": {},
+   "price_text": "10-14 PA",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Sorceress Fire + 30+ Life",
+   "kw": [
+    "fire",
+    "sorceress"
+   ],
+   "requires": {
+    "life": 30
+   },
+   "price_text": "Lo - Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Assassin Traps plain",
+   "kw": [
+    "traps"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Assassin Martial Arts + 12% FHR",
+   "kw": [
+    "martial arts"
+   ],
+   "requires": {
+    "fhr": 12
+   },
+   "price_text": "1 Ber",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Amazon Javelin & Spear plain",
+   "kw": [
+    "javelin"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Amazon Javelin & Spear + 45 Life",
+   "kw": [
+    "javelin"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "12-20 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Necromancer Poison & Bone plain",
+   "kw": [
+    "poison and bone"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Necromancer Poison & Bone + 20+ Life",
+   "kw": [
+    "poison and bone"
+   ],
+   "requires": {
+    "life": 20
+   },
+   "price_text": "Vex - Ohm",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Necromancer Poison & Bone + 45 Life",
+   "kw": [
+    "poison and bone"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "3-30 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Barbarian Warcries plain",
+   "kw": [
+    "warcries"
+   ],
+   "requires": {},
+   "price_text": "10-14 PA",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Druid Elemental plain",
+   "kw": [
+    "elemental"
+   ],
+   "requires": {},
+   "price_text": "10-14 PA",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "Low-demand Skiller plain",
+   "kw": [],
+   "requires": {},
+   "price_text": "3-7 PA",
+   "tier_level": 0,
+   "note": "confidence: medium"
+  }
+ ]
+}

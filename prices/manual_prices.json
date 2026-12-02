@@ -1,0 +1,17 @@
+{
+ "perfect_only": [
+  "nords-tenderizer"
+ ],
+ "prices": {
+  "the-cats-eye": "1-3 PA",
+  "metalgrid": "5-14 PA",
+  "seraphims-hymn": "~3 PA",
+  "flame-rift": "1-2 Ist",
+  "kiras-guardian": "1-3 PA",
+  "spirit": "6-9 PA",
+  "insight": "9-15 PA",
+  "wisdom": "3-6 PA",
+  "treads-of-cthon": "1-3 PA"
+ },
+ "_comment": "Ручные цены уников/сетов, которых нет в prices_traderie_nl_sc.json (ключ = имя в нижнем регистре через дефисы). Источник: старый гайд Blizzard forum (Lem~1 PA, Pul~3 PA, Um~6 PA, Ist=14 PA) и оценка. Правь здесь. 20Nov (16:30): Spirit/Insight - по комьюнити-таблице (Spirit Um-Mal; Insight CV/CA Mal-Mal+Um, у этер Thresher 17 Med 5-6 Ist), Wisdom - оценка по сумме рун (Pul+Ith+Eld), Treads of Cthon - оценка (на форуме Blizzard ~Io)."
+}

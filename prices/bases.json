@@ -1,0 +1,1778 @@
+{
+ "rules": {
+  "_comment": "Правила отсева белых баз (Vova, 24.11). Копья (spea) и древковое (pole): неэфирные на продажу не годятся. eth_only: база ценна только эфирной и с этими сокетами. 25.11: white — правила белых баз сверху вниз, первое совпадение (отсев — Gemini, цены — сделки Traderie 25.11, PC SC NL). Ключи: bases/types, sockets, eth, ed [мин,макс] (Superior ED), ar (мин), superior, low_quality, tab_max (макс. +ветка), single3 (любой из навыков +3) → price+note или vendor (причина).",
+  "non_eth_vendor_types": {
+   "spea": "неэфирное копьё не продаётся",
+   "pole": "неэфирное древковое не продаётся"
+  },
+  "skills_required_types": {
+   "aspe": "копьё амазонки без +Javelin and Spear Skills не продаётся"
+  },
+  "eth_only": {
+   "Ghost Spear": {
+    "0": "под Ларзука 6os (BotD)",
+    "4": "под Infinity",
+    "6": "под BotD"
+   }
+  },
+  "white": [
+   {
+    "bases": [
+     "Giant Thresher",
+     "Great Poleaxe"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "price": "2-5 Jah",
+    "note": "eth Superior под Infinity/BotD (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thresher",
+     "Colossus Voulge"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     4
+    ],
+    "price": "1-4 Jah",
+    "note": "eth Superior 4os под Infinity (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thresher",
+     "Colossus Voulge",
+     "Cryptic Axe",
+     "Mancatcher"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     0,
+     4,
+     5
+    ],
+    "price": "2-14 Ist",
+    "note": "eth Superior (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Giant Thresher"
+    ],
+    "eth": true,
+    "sockets": [
+     0,
+     4
+    ],
+    "price": "5-13 Ist",
+    "note": "eth под Infinity (0os: Ларзук 6os, куб на 4os) (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thresher",
+     "Great Poleaxe"
+    ],
+    "eth": true,
+    "sockets": [
+     4
+    ],
+    "price": "1-2 Ist",
+    "note": "eth 4os под Infinity/Insight (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Cryptic Axe",
+     "Colossus Voulge",
+     "Mancatcher"
+    ],
+    "eth": true,
+    "sockets": [
+     4
+    ],
+    "price": "Um-Ist",
+    "note": "eth 4os под Infinity/Insight (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Giant Thresher",
+     "Great Poleaxe",
+     "Thresher",
+     "Colossus Voulge",
+     "Cryptic Axe",
+     "Mancatcher"
+    ],
+    "eth": true,
+    "sockets": [
+     5,
+     6
+    ],
+    "price": "Pul-Um",
+    "note": "eth 5–6os: рынок ~Um (у Gemini Um–Ist+ — завышено) (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Giant Thresher",
+     "Great Poleaxe",
+     "Thresher",
+     "Colossus Voulge",
+     "Cryptic Axe",
+     "Mancatcher"
+    ],
+    "eth": true,
+    "sockets": [
+     0
+    ],
+    "price": "Um-2 Ist",
+    "note": "eth 0os: Ларзук — максимум, куб — случайно 1–N (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Giant Thresher",
+     "Colossus Voulge",
+     "Mancatcher"
+    ],
+    "eth": false,
+    "superior": true,
+    "sockets": [
+     4,
+     5
+    ],
+    "price": "2-14 Ist",
+    "note": "Superior (мало сделок) (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thresher",
+     "Great Poleaxe"
+    ],
+    "eth": false,
+    "superior": true,
+    "sockets": [
+     3,
+     4,
+     5
+    ],
+    "price": "Um",
+    "note": "Superior под Варлока/мили (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Colossus Blade"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     5
+    ],
+    "price": "10-20 Jah",
+    "note": "eth Superior 5os под Death (мало сделок) (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Colossus Blade",
+     "Champion Axe",
+     "Decapitator"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     5,
+     6
+    ],
+    "price": "1-5 Jah",
+    "note": "eth Superior под Death/BotD (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thunder Maul",
+     "Ogre Maul"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     5,
+     6
+    ],
+    "price": "1-3 Jah",
+    "note": "eth Superior под Death/BotD (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Thunder Maul",
+     "Ogre Maul",
+     "Champion Axe",
+     "Decapitator",
+     "Feral Axe",
+     "Colossus Blade",
+     "Colossus Sword",
+     "Silver-Edged Axe",
+     "Silver-edged Axe"
+    ],
+    "eth": true,
+    "superior": true,
+    "sockets": [
+     0
+    ],
+    "price": "Ist-Lo",
+    "note": "eth Superior 0os: Ларзук — максимум (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe"
+    ],
+    "eth": true,
+    "sockets": [
+     5
+    ],
+    "price": "2-4 Ist",
+    "note": "eth 5os под Death (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Colossus Blade"
+    ],
+    "eth": true,
+    "sockets": [
+     5
+    ],
+    "price": "2-7 Ist",
+    "note": "eth 5os под Death (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thunder Maul"
+    ],
+    "eth": true,
+    "sockets": [
+     0,
+     5
+    ],
+    "price": "7-14 Ist",
+    "note": "eth под Death (0os: Ларзук 6os) (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Thunder Maul"
+    ],
+    "eth": true,
+    "sockets": [
+     4,
+     6
+    ],
+    "price": "1-2 Ist",
+    "note": "eth (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Feral Axe",
+     "Silver-Edged Axe",
+     "Silver-edged Axe"
+    ],
+    "eth": true,
+    "sockets": [
+     4
+    ],
+    "price": "Um",
+    "note": "eth 4os под Oath (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Thunder Maul",
+     "Ogre Maul",
+     "Champion Axe",
+     "Decapitator",
+     "Feral Axe",
+     "Colossus Blade",
+     "Colossus Sword",
+     "Silver-Edged Axe",
+     "Silver-edged Axe"
+    ],
+    "eth": true,
+    "sockets": [
+     0
+    ],
+    "price": "Um-2 Ist",
+    "note": "eth 0os: Ларзук — максимум, куб — случайно 1–N (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Thunder Maul",
+     "Ogre Maul",
+     "Champion Axe",
+     "Decapitator",
+     "Feral Axe",
+     "Colossus Blade",
+     "Colossus Sword",
+     "Silver-Edged Axe",
+     "Silver-edged Axe"
+    ],
+    "eth": true,
+    "sockets": [
+     4,
+     5,
+     6
+    ],
+    "price": "Pul-Um",
+    "note": "eth без Superior (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Champion Axe",
+     "Decapitator",
+     "Colossus Blade",
+     "Thunder Maul"
+    ],
+    "eth": false,
+    "superior": true,
+    "sockets": [
+     0,
+     4,
+     5,
+     6
+    ],
+    "price": "1-14 Ist",
+    "note": "Superior (цена по ED) (рынок 25.11)"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Thunder Maul",
+     "Ogre Maul",
+     "Champion Axe",
+     "Decapitator",
+     "Feral Axe",
+     "Colossus Blade",
+     "Colossus Sword",
+     "Silver-Edged Axe",
+     "Silver-edged Axe"
+    ],
+    "eth": true,
+    "vendor": "eth 1–3os: сокеты уже пробиты, нужны 4–6os или 0os"
+   },
+   {
+    "bases": [
+     "Glorious Axe",
+     "Thunder Maul",
+     "Ogre Maul",
+     "Champion Axe",
+     "Decapitator",
+     "Feral Axe",
+     "Colossus Blade",
+     "Colossus Sword",
+     "Silver-Edged Axe",
+     "Silver-edged Axe"
+    ],
+    "vendor": "неэфирный без Superior не продаётся"
+   },
+   {
+    "types": [
+     "wand"
+    ],
+    "sockets": [
+     2
+    ],
+    "single3": [
+     "Bone Spear",
+     "Poison Nova"
+    ],
+    "note": "2os +3 под White (проверь рынок)"
+   },
+   {
+    "types": [
+     "bow",
+     "abow",
+     "xbow"
+    ],
+    "low_quality": true,
+    "vendor": "низкое качество: починка в Кубе сбросит iLvl до 1"
+   },
+   {
+    "types": [
+     "phlm"
+    ],
+    "single3": [
+     "Battle Orders"
+    ],
+    "sockets": [
+     0,
+     3
+    ],
+    "price": "1-3 Ist",
+    "note": "+3 BO (оценка)"
+   },
+   {
+    "types": [
+     "phlm"
+    ],
+    "single3": [
+     "War Cry",
+     "Shout",
+     "Find Item"
+    ],
+    "sockets": [
+     0,
+     3
+    ],
+    "price": "3-14 PA",
+    "note": "+3 к ключевому навыку (оценка)"
+   },
+   {
+    "types": [
+     "pelt"
+    ],
+    "single3": [
+     "Tornado",
+     "Fury",
+     "Hurricane",
+     "Oak Sage"
+    ],
+    "sockets": [
+     0,
+     3
+    ],
+    "price": "3-14 PA",
+    "note": "+3 к ключевому навыку (оценка)"
+   },
+   {
+    "types": [
+     "phlm",
+     "pelt"
+    ],
+    "vendor": "нет +3 к ключевому навыку или не 0/3os"
+   },
+   {
+    "types": [
+     "abow"
+    ],
+    "tab_max": 2,
+    "vendor": "нужно +3 Bow and Crossbow Skills"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "ar": 3,
+    "price": "8-9 Jah",
+    "note": "Faith, 15% ED / 3 AR"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-3 Jah",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     5,
+     14
+    ],
+    "price": "3-13 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "1-4 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-6 Jah",
+    "note": "Mist"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "ed": [
+     10,
+     14
+    ],
+    "price": "6-12 Ist",
+    "note": "Mist"
+   },
+   {
+    "bases": [
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "6-8 Jah",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     10,
+     14
+    ],
+    "price": "1-6 Jah",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "4-6 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "6-13 Jah",
+    "note": "Mist"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow",
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "price": "11-14 PA",
+    "note": "Mist / CtA"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow",
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     3
+    ],
+    "price": "3-8 PA",
+    "note": "3os, спрос слабый"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow",
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "superior": true,
+    "price": "11-14 PA",
+    "note": "Ларзук даст 5os (Mist / CtA), не под Faith"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow",
+     "Grand Matron Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "price": "8-14 PA",
+    "note": "Ларзук даст 5os; 4os под Faith — Куб 1/6"
+   },
+   {
+    "bases": [
+     "Matriarchal Bow",
+     "Grand Matron Bow"
+    ],
+    "vendor": "такие сокеты не нужны"
+   },
+   {
+    "bases": [
+     "Great Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "ar": 3,
+    "price": "3-5 Ist",
+    "note": "Faith, 15% ED / 3 AR"
+   },
+   {
+    "bases": [
+     "Great Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-2 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Great Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     10,
+     14
+    ],
+    "price": "3-10 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Great Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "superior": true,
+    "price": "3-6 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Great Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "2-5 PA",
+    "note": "Faith, обычный"
+   },
+   {
+    "bases": [
+     "Blade Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "ar": 3,
+    "price": "1 Jah",
+    "note": "Faith, 15% ED / 3 AR"
+   },
+   {
+    "bases": [
+     "Blade Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-2 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Blade Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     10,
+     14
+    ],
+    "price": "8-14 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Blade Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "superior": true,
+    "price": "5-8 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Blade Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "1-4 PA",
+    "note": "Faith, обычный"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "ar": 3,
+    "price": "1 Jah",
+    "note": "Faith, 15% ED / 3 AR"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "2-12 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     10,
+     14
+    ],
+    "price": "1-2 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "superior": true,
+    "price": "8-14 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "5-8 PA",
+    "note": "Faith, обычный"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "ar": 3,
+    "price": "1-2 Jah",
+    "note": "Faith, 15% ED / 3 AR"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-6 Ist",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "ed": [
+     10,
+     14
+    ],
+    "price": "10-14 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "superior": true,
+    "price": "3-10 PA",
+    "note": "Faith"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "3-4 PA",
+    "note": "Faith, обычный"
+   },
+   {
+    "bases": [
+     "Great Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "ar": 3,
+    "price": "3-4 Ist",
+    "note": "Ларзук 4os → Faith"
+   },
+   {
+    "bases": [
+     "Great Bow",
+     "Blade Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     14,
+     15
+    ],
+    "price": "8-14 PA",
+    "note": "Ларзук 4os → Faith"
+   },
+   {
+    "bases": [
+     "Great Bow",
+     "Blade Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     10,
+     13
+    ],
+    "price": "4-6 PA",
+    "note": "Ларзук 4os → Faith"
+   },
+   {
+    "bases": [
+     "Great Bow",
+     "Blade Bow"
+    ],
+    "sockets": [
+     3
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "8-11 PA",
+    "note": "3os, спрос слабый"
+   },
+   {
+    "bases": [
+     "Great Bow",
+     "Blade Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "vendor": "обычный 0os или слабый Superior"
+   },
+   {
+    "bases": [
+     "Great Bow",
+     "Blade Bow"
+    ],
+    "vendor": "сокеты не под Faith"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-6 Ist",
+    "note": "Mist"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "10-13 Ist",
+    "note": "Mist"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     5
+    ],
+    "ed": [
+     11,
+     14
+    ],
+    "price": "11-14 PA",
+    "note": "Mist"
+   },
+   {
+    "bases": [
+     "Diamond Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-6 Ist",
+    "note": "15% ED, Ларзук даст 5os"
+   },
+   {
+    "bases": [
+     "Shadow Bow"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "10-13 Ist",
+    "note": "15% ED, Ларзук даст 5os"
+   },
+   {
+    "bases": [
+     "Diamond Bow",
+     "Shadow Bow"
+    ],
+    "vendor": "нужны 4os или 15% ED"
+   },
+   {
+    "bases": [
+     "Circlet",
+     "Coronet"
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "8-14 PA",
+    "note": "15% ED, спрос слабый"
+   },
+   {
+    "bases": [
+     "Circlet",
+     "Coronet"
+    ],
+    "vendor": "максимум 2os, рунворды в шлем — 3os"
+   },
+   {
+    "bases": [
+     "Diadem"
+    ],
+    "sockets": [
+     3
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "4-13 Ist",
+    "note": "3os, 15% ED"
+   },
+   {
+    "bases": [
+     "Diadem"
+    ],
+    "sockets": [
+     3
+    ],
+    "price": "10-14 PA",
+    "note": "3os"
+   },
+   {
+    "bases": [
+     "Diadem"
+    ],
+    "sockets": [
+     0
+    ],
+    "eth": true,
+    "price": "8-14 PA",
+    "note": "под Ларзука 3os, не под Imbue"
+   },
+   {
+    "bases": [
+     "Diadem"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "4-13 Ist",
+    "note": "15% ED, Ларзук 3os / Imbue"
+   },
+   {
+    "bases": [
+     "Diadem"
+    ],
+    "sockets": [
+     0
+    ],
+    "price": "8-14 PA",
+    "note": "Imbue у Чарси / Ларзук 3os"
+   },
+   {
+    "bases": [
+     "Diadem"
+    ],
+    "vendor": "нужны 0os или 3os"
+   },
+   {
+    "bases": [
+     "Tiara"
+    ],
+    "sockets": [
+     3
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-3 Ist",
+    "note": "3os, 15% ED (оценка)"
+   },
+   {
+    "bases": [
+     "Tiara"
+    ],
+    "sockets": [
+     3
+    ],
+    "price": "2-8 PA",
+    "note": "3os"
+   },
+   {
+    "bases": [
+     "Tiara"
+    ],
+    "sockets": [
+     0
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "8-14 PA",
+    "note": "15% ED (оценка)"
+   },
+   {
+    "bases": [
+     "Tiara"
+    ],
+    "vendor": "нужны 3os"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "eth": true,
+    "sockets": [
+     4
+    ],
+    "price": "11-14 PA",
+    "note": "Spirit"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "eth": true,
+    "sockets": [
+     5
+    ],
+    "price": "11-14 PA",
+    "note": "CtA"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "eth": true,
+    "sockets": [
+     3
+    ],
+    "vendor": "эфирный 3os: мили-рунворды не починить"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "sockets": [
+     3
+    ],
+    "ed": [
+     15,
+     15
+    ],
+    "price": "1-4 Ist",
+    "note": "3os, 15% ED"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "sockets": [
+     4
+    ],
+    "price": "2-5 PA",
+    "note": "Spirit"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "sockets": [
+     5
+    ],
+    "price": "4-9 PA",
+    "note": "CtA"
+   },
+   {
+    "bases": [
+     "Crystal Sword"
+    ],
+    "sockets": [
+     6
+    ],
+    "price": "8-11 PA",
+    "note": "6os"
+   },
+   {
+    "types": [
+     "grim"
+    ],
+    "single3": [
+     "Abyss",
+     "Eldritch Blast",
+     "Miasma Chain"
+    ],
+    "price": "4-13 Ist",
+    "note": "гримуар +3 (Splendor / Vigilance / Rhyme, 2os)"
+   },
+   {
+    "types": [
+     "grim"
+    ],
+    "single3": [
+     "Bind Demon",
+     "Apocalypse"
+    ],
+    "price": "1-13 Ist",
+    "note": "гримуар +3"
+   },
+   {
+    "types": [
+     "grim"
+    ],
+    "single3": [
+     "Blood Boil",
+     "Ring of Fire",
+     "Flame Wave",
+     "Summon Tainted"
+    ],
+    "price": "8-14 PA",
+    "note": "гримуар +3, спрос слабый"
+   },
+   {
+    "types": [
+     "grim"
+    ],
+    "vendor": "нет +3 к атакующему навыку"
+   },
+   {
+    "types": [
+     "knif"
+    ],
+    "single3": [
+     "Abyss",
+     "Eldritch Blast",
+     "Miasma Chain"
+    ],
+    "sockets": [
+     0,
+     3
+    ],
+    "price": "3-6 Ist",
+    "note": "Void (3os)"
+   },
+   {
+    "types": [
+     "knif"
+    ],
+    "single3": [
+     "Blood Oath",
+     "Blood Boil",
+     "Bind Demon"
+    ],
+    "sockets": [
+     0,
+     3
+    ],
+    "price": "1-4 Ist",
+    "note": "Void (3os)"
+   }
+  ]
+ },
+ "bases": [
+  {
+   "name": "Monarch",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Troll Nest",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Sacred Targe",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Sacred Rondache",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Vortex Shield",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Archon Plate",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Mage Plate",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Dusk Shroud",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Wire Fleece",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Great Hauberk",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Scarab Husk",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Kraken Shell",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Sacred Armor",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Lacquered Plate",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Crystal Sword",
+   "tier": "A",
+   "valid_sockets": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Phase Blade",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Flail",
+   "tier": "A",
+   "valid_sockets": [
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Berserker Axe",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Colossus Blade",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Colossus Sword",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Thresher",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Giant Thresher",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Cryptic Axe",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Great Poleaxe",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "name": "Colossus Voulge",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Mancatcher",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Grand Matron Bow",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ],
+   "require_skills": true
+  },
+  {
+   "name": "Matriarchal Bow",
+   "tier": "S",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ],
+   "require_skills": true
+  },
+  {
+   "name": "Blade Bow",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4
+   ]
+  },
+  {
+   "name": "Shadow Bow",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Diamond Bow",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    4,
+    5
+   ]
+  },
+  {
+   "name": "Hydra Bow",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    4,
+    6
+   ]
+  },
+  {
+   "name": "Matriarchal Pike",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    4,
+    5,
+    6
+   ],
+   "require_skills": true
+  },
+  {
+   "name": "Polished Wand",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    2
+   ],
+   "require_skills": true
+  },
+  {
+   "name": "Diadem",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Tiara",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Bone Visage",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Demonhead",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    3
+   ]
+  },
+  {
+   "name": "Occult Codex",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Dark Codex",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Codex",
+   "tier": "C",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Blasphemous Compendium",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Possessed Compendium",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Compendium",
+   "tier": "C",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Blasphemous Grimoire",
+   "tier": "A",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Possessed Grimoire",
+   "tier": "B",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Grimoire",
+   "tier": "C",
+   "valid_sockets": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1273 @@
+{
+ "_comment": "Ценные СИНИЕ вещи (PC/SC/NL). ОЦЕНКА по правилам комьюнити (форум Blizzard, almarsguides, листинги продавцов 2025-26), не Traderie: правь цены здесь. Правила сверху вниз, срабатывает первое подходящее. types = код типа базы (base_items_new.json: glov, circ, amul, ring, orb, head, ashd, phlm, pelt, h2h, h2h2, ajav, aspe, abow, jave, spea, bow, grim, swor, axe ...). requires: минимум по статам; skills = max(tab_skills, class_skills, all_skills). bases: только эти базы. single: одиночные навыки класса {«имя навыка»: минимум} (staffmods на классовых вещах, +1..+3). 21.11: сверено с листингами NL (eBay RPGcash: магические перчатки 3 jav/20 IAS в самой дешёвой категории ~$2, Ist ~$1; HR = 12-14 Ist по таблице NL value). any_of: хотя бы один стат из списка; tier: только база этого тира (Elite); low_tree_price: цена, если +N к малоценной ветке (иначе 1-5 PA). 25.11: короны и Monarch — цены по сделкам Traderie (снимок 20-25.11); class — слово в строке навыков класса, poison_length — Poison Length Reduced.",
+ "rules": [
+  {
+   "name": "Trap claw 3 traps + 3 LS + 3 DS",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single": {
+    "Lightning Sentry": 3,
+    "Death Sentry": 3
+   },
+   "price_text": "5-20 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Trap claw 3 LS + 3 DS",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "single": {
+    "Lightning Sentry": 3,
+    "Death Sentry": 3
+   },
+   "price_text": "1-5 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Trap claw 3 traps + 3 LS",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single": {
+    "Lightning Sentry": 3
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "WoF claw 3 traps + 3 WoF",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single": {
+    "Wake of Fire": 3
+   },
+   "price_text": "5-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "BO helm 3 warcries + 3 BO",
+   "types": [
+    "phlm"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single": {
+    "Battle Orders": 3
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "BO helm 3 BO",
+   "types": [
+    "phlm"
+   ],
+   "single": {
+    "Battle Orders": 3
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Enchant orb 3 fire + 3 Enchant",
+   "types": [
+    "orb"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single": {
+    "Enchant": 3
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Orb 3 tree + 3 main skill + 20 FCR",
+   "types": [
+    "orb"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20
+   },
+   "single_any": [
+    "Blizzard",
+    "Frozen Orb",
+    "Fire Ball",
+    "Meteor",
+    "Hydra",
+    "Lightning",
+    "Chain Lightning",
+    "Nova"
+   ],
+   "price_text": "3-10 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "LF javelin 3 jav + 3 LF + 40 IAS",
+   "types": [
+    "ajav",
+    "jave"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "ias": 40
+   },
+   "single": {
+    "Lightning Fury": 3
+   },
+   "price_text": "10-30 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "LF javelin 3 jav + 3 LF",
+   "types": [
+    "ajav",
+    "jave"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single": {
+    "Lightning Fury": 3
+   },
+   "price_text": "1-5 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Druid pelt 3 elemental + 3 Tornado/Hurricane",
+   "types": [
+    "pelt"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single_any": [
+    "Tornado",
+    "Hurricane"
+   ],
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Necro head 3 tree + 3 main skill",
+   "types": [
+    "head"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single_any": [
+    "Bone Spear",
+    "Poison Nova",
+    "Corpse Explosion",
+    "Raise Skeleton"
+   ],
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Paladin shield 3 combat + 3 FoH/Hammer",
+   "types": [
+    "ashd"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "single_any": [
+    "Fist of the Heavens",
+    "Blessed Hammer",
+    "Holy Shield"
+   ],
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 3 demon + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "demon"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "12-17 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 chaos + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "chaos"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "8-10 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 eldritch + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "eldritch"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "3-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 fire + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "2-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 poison and bone + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "poison and bone"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "2-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 cold + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "cold"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 lightning + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "lightning"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 elemental + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "elemental"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1-4 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 combat + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "combat"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1-2 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 summoning + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "summoning",
+    "passive"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 trap + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "trap"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "6-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 tree + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "low_tree_price": "4-7 Ist",
+   "price_text": "6-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 Warlock + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "class": [
+    "warlock"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "2-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 Necro + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "class": [
+    "necro"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "1 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 class + 20 FCR + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20,
+    "sockets": 2
+   },
+   "price_text": "4-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 warlock tree + 20 FCR (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "demon",
+    "chaos",
+    "eldritch"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20
+   },
+   "price_text": "1-2 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 top tree + 20 FCR (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "combat",
+    "cold",
+    "summoning",
+    "poison and bone",
+    "elemental"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20
+   },
+   "price_text": "4-7 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 tree + 20 FCR (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20
+   },
+   "low_tree_price": "8-14 PA",
+   "price_text": "1-4 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 2 class + 20 FCR (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 3 tree + 30 FRW + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "combat",
+    "demon",
+    "chaos",
+    "eldritch",
+    "cold",
+    "lightning",
+    "trap"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "frw": 30,
+    "sockets": 2
+   },
+   "price_text": "1-2 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 tree + 80 Life + 2os",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "demon",
+    "chaos",
+    "lightning",
+    "eldritch"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "life": 80,
+    "sockets": 2
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 tree + 80 Life (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "demon",
+    "chaos",
+    "lightning",
+    "eldritch",
+    "summoning",
+    "trap",
+    "martial"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "life": 80
+   },
+   "price_text": "2-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 3 tree + 30 FRW (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "combat",
+    "chaos",
+    "eldritch",
+    "summoning",
+    "trap",
+    "martial",
+    "cold",
+    "lightning",
+    "demon"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "frw": 30
+   },
+   "price_text": "1-4 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 class + 30 FRW + 2os",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "frw": 30,
+    "sockets": 2
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Circlet 2 class + 30 FRW (Larzuk)",
+   "types": [
+    "circ"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "frw": 30
+   },
+   "price_text": "8-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 3 tree + Str/Dex",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "demon",
+    "chaos",
+    "eldritch",
+    "summoning",
+    "poison and bone",
+    "lightning"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "any_of": {
+    "strength": 18,
+    "dexterity": 20
+   },
+   "price_text": "1-2 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Circlet 3 fire/demon/chaos/eldritch",
+   "types": [
+    "circ"
+   ],
+   "tree": [
+    "fire",
+    "demon",
+    "chaos",
+    "eldritch"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "price_text": "8-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Diadem 3os + 20 FCR",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3,
+    "fcr": 20
+   },
+   "price_text": "4-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Diadem 3os + 30 FRW",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3,
+    "frw": 30
+   },
+   "price_text": "2-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Tiara 3os + 20 FCR",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara"
+   ],
+   "requires": {
+    "sockets": 3,
+    "fcr": 20
+   },
+   "price_text": "2 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Tiara 3os + 30 FRW",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara"
+   ],
+   "requires": {
+    "sockets": 3,
+    "frw": 30
+   },
+   "price_text": "1 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Diadem 3os + 7 LL",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3,
+    "life_leech": 7
+   },
+   "price_text": "10-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Tiara 3os + 7 LL",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara"
+   ],
+   "requires": {
+    "sockets": 3,
+    "life_leech": 7
+   },
+   "price_text": "1-2 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "3os + 80 Life",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara",
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3,
+    "life": 80
+   },
+   "price_text": "10-13 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "3os + 23 MF",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara",
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3,
+    "mf": 23
+   },
+   "price_text": "1 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "3os + Str/Dex/leech/Life",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara",
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3
+   },
+   "any_of": {
+    "dexterity": 20,
+    "strength": 25,
+    "mana_leech": 7,
+    "life": 70,
+    "max_damage": 10
+   },
+   "price_text": "1-6 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "3os + 20 FRW",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara",
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3,
+    "frw": 20
+   },
+   "price_text": "1-2 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "3os",
+   "types": [
+    "circ"
+   ],
+   "bases": [
+    "Tiara",
+    "Diadem"
+   ],
+   "requires": {
+    "sockets": 3
+   },
+   "price_text": "8-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Gloves 3 tree + 20 IAS",
+   "types": [
+    "glov"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "ias": 20
+   },
+   "price_text": "2-4 Ist",
+   "tier_level": 2,
+   "low_tree_price": "5-14 PA"
+  },
+  {
+   "name": "Gloves 2 tree + 20 IAS",
+   "types": [
+    "glov"
+   ],
+   "requires": {
+    "tab_skills": 2,
+    "ias": 20
+   },
+   "price_text": "5-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Gloves 3 tree",
+   "types": [
+    "glov"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "price_text": "3-8 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Amulet 2 class skills + FCR",
+   "types": [
+    "amul"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 10
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Amulet 3 tree + FCR",
+   "types": [
+    "amul"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 10
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Amulet 3 tree / 2 class skills",
+   "types": [
+    "amul"
+   ],
+   "requires": {
+    "skills": 2
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Amulet high MF",
+   "types": [
+    "amul"
+   ],
+   "requires": {
+    "mf": 25
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Orb 3 tree + 20 FCR",
+   "types": [
+    "orb"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20
+   },
+   "price_text": "2-5 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Orb 3 tree",
+   "types": [
+    "orb"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Javelin 3 tree + 40 IAS",
+   "types": [
+    "ajav",
+    "jave",
+    "aspe",
+    "spea"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "ias": 40
+   },
+   "price_text": "5-15 Ist",
+   "tier_level": 2
+  },
+  {
+   "name": "Javelin 3 tree + IAS",
+   "types": [
+    "ajav",
+    "jave",
+    "aspe",
+    "spea"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "ias": 20
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Javelin/Spear 3 tree",
+   "types": [
+    "ajav",
+    "aspe"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Claw 3 tree + 40 IAS",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "ias": 40
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Claw 3 tree",
+   "types": [
+    "h2h",
+    "h2h2"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Class helm/shield/pelt/head 3 tree",
+   "types": [
+    "phlm",
+    "pelt",
+    "head",
+    "ashd",
+    "grim"
+   ],
+   "requires": {
+    "tab_skills": 3
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Top base Cruel + 40 IAS",
+   "types": [
+    "swor",
+    "axe",
+    "pole",
+    "hamm",
+    "mace",
+    "spea",
+    "h2h",
+    "h2h2"
+   ],
+   "top_base": true,
+   "requires": {
+    "enhanced_damage": 201,
+    "ias": 40
+   },
+   "price_text": "1-5 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Top base Cruel",
+   "types": [
+    "swor",
+    "axe",
+    "pole",
+    "hamm",
+    "mace",
+    "spea",
+    "h2h",
+    "h2h2"
+   ],
+   "top_base": true,
+   "requires": {
+    "enhanced_damage": 201
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "JMoD: Monarch 4os + 30 FBR / 20 ICB",
+   "types": [
+    "shie"
+   ],
+   "bases": [
+    "Monarch"
+   ],
+   "requires": {
+    "sockets": 4,
+    "fbr": 30
+   },
+   "price_text": "7-12 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Monarch 4os + 15 FBR / 10 ICB",
+   "types": [
+    "shie"
+   ],
+   "bases": [
+    "Monarch"
+   ],
+   "requires": {
+    "sockets": 4,
+    "fbr": 15
+   },
+   "price_text": "1-2 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Monarch 4os + -30% Req",
+   "types": [
+    "shie"
+   ],
+   "bases": [
+    "Monarch"
+   ],
+   "requires": {
+    "sockets": 4,
+    "req_minus": 30
+   },
+   "price_text": "4-5 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Monarch 4os + PLR 75",
+   "types": [
+    "shie"
+   ],
+   "bases": [
+    "Monarch"
+   ],
+   "requires": {
+    "sockets": 4,
+    "poison_length": 75
+   },
+   "price_text": "2-4 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Monarch 4os + 50 Life",
+   "types": [
+    "shie"
+   ],
+   "bases": [
+    "Monarch"
+   ],
+   "requires": {
+    "sockets": 4,
+    "life": 50
+   },
+   "price_text": "2-3 Jah",
+   "tier_level": 2
+  },
+  {
+   "name": "Monarch 4os",
+   "types": [
+    "shie"
+   ],
+   "bases": [
+    "Monarch"
+   ],
+   "requires": {
+    "sockets": 4
+   },
+   "price_text": "11-14 PA",
+   "tier_level": 2
+  },
+  {
+   "name": "Jeweler's shield of Deflecting (4os + 30 FBR)",
+   "types": [
+    "shie"
+   ],
+   "requires": {
+    "sockets": 4,
+    "fbr": 30
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Jeweler's elite armor + life/FHR/stats (4os)",
+   "types": [
+    "tors"
+   ],
+   "tier": "Elite",
+   "requires": {
+    "sockets": 4
+   },
+   "any_of": {
+    "life": 81,
+    "fhr": 24,
+    "strength": 16,
+    "dexterity": 10
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Ring 12+ all res + 10 FCR",
+   "types": [
+    "ring"
+   ],
+   "requires": {
+    "all_res": 12,
+    "fcr": 10
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Ring 12+ all res + str/dex/LL",
+   "types": [
+    "ring"
+   ],
+   "requires": {
+    "all_res": 12
+   },
+   "any_of": {
+    "strength": 16,
+    "dexterity": 16,
+    "life_leech": 7
+   },
+   "price_text": "3-14 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Ring 10 FCR + res/mana",
+   "types": [
+    "ring"
+   ],
+   "requires": {
+    "fcr": 10
+   },
+   "any_of": {
+    "all_res": 8,
+    "mana": 91,
+    "life": 31
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Ring 12+ all res",
+   "types": [
+    "ring"
+   ],
+   "requires": {
+    "all_res": 12
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Ring high MF",
+   "types": [
+    "ring"
+   ],
+   "requires": {
+    "mf": 25
+   },
+   "price_text": "1-5 PA",
+   "tier_level": 1
+  },
+  {
+   "name": "Warlock dagger 2 class + 20 FCR",
+   "types": [
+    "knif"
+   ],
+   "class": [
+    "warlock"
+   ],
+   "requires": {
+    "class_skills": 2,
+    "fcr": 20
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  },
+  {
+   "name": "Warlock dagger 3 Chaos + 20 FCR",
+   "types": [
+    "knif"
+   ],
+   "tree": [
+    "chaos"
+   ],
+   "requires": {
+    "tab_skills": 3,
+    "fcr": 20
+   },
+   "price_text": "1-3 Ist",
+   "tier_level": 1
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+  "rules": [
+    {
+      "name": "3 Max / AR / High Life",
+      "requires": { "max_damage": 3, "attack_rating": 15, "life": 16 },
+      "max_values": { "max_damage": 3, "attack_rating": 20, "life": 20 },
+      "base_score": 9.2,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "3 Max / AR / Mid Life",
+      "requires": { "max_damage": 3, "attack_rating": 10, "life": 15 },
+      "max_values": { "max_damage": 3, "attack_rating": 20, "life": 20 },
+      "base_score": 8.5,
+      "rune_value": "SUR - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "3 Max / AR / FRW or FHR",
+      "requires": { "max_damage": 3, "attack_rating": 15 },
+      "any_suffix": { "frw": 3, "fhr": 5, "strength": 2, "dexterity": 2 },
+      "max_values": { "max_damage": 3, "attack_rating": 20 },
+      "base_score": 8.1,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "3 Max / AR / MF or Low Life",
+      "requires": { "max_damage": 3, "attack_rating": 12 },
+      "any_suffix": { "mf": 6, "life": 10, "gold_find": 8 },
+      "max_values": { "max_damage": 3, "attack_rating": 20 },
+      "base_score": 7.4,
+      "rune_value": "IST - GUL",
+      "tier_level": 1
+    },
+    {
+      "name": "3 Max / 20 AR",
+      "requires": { "max_damage": 3, "attack_rating": 20 },
+      "max_values": { "max_damage": 3, "attack_rating": 20 },
+      "base_score": 7.0,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "5 All Res / High Life",
+      "requires": { "all_res": 5, "life": 16 },
+      "max_values": { "all_res": 5, "life": 20 },
+      "base_score": 9.3,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "5 All Res / MF",
+      "requires": { "all_res": 5, "mf": 6 },
+      "max_values": { "all_res": 5, "mf": 7 },
+      "base_score": 9.0,
+      "rune_value": "BER - JAH",
+      "tier_level": 2
+    },
+    {
+      "name": "5 All Res / FHR or FRW",
+      "requires": { "all_res": 5 },
+      "any_suffix": { "fhr": 5, "frw": 3 },
+      "max_values": { "all_res": 5 },
+      "base_score": 8.3,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "5 All Res / Utility",
+      "requires": { "all_res": 5 },
+      "any_suffix": { "life": 10, "strength": 2, "dexterity": 2, "gold_find": 8 },
+      "max_values": { "all_res": 5 },
+      "base_score": 7.6,
+      "rune_value": "IST - GUL",
+      "tier_level": 1
+    },
+    {
+      "name": "3-4 All Res / Life or MF",
+      "requires": { "all_res": 3 },
+      "any_suffix": { "life": 15, "mf": 6, "fhr": 5, "frw": 3 },
+      "max_values": { "all_res": 5 },
+      "base_score": 7.3,
+      "rune_value": "IST - GUL",
+      "tier_level": 1
+    },
+    {
+      "name": "5 All Res (Clean)",
+      "requires": { "all_res": 5 },
+      "max_values": { "all_res": 5 },
+      "base_score": 7.0,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "11 Single Res / High Life",
+      "any_prefix": { "cold_res": 11, "fire_res": 11, "lightning_res": 11, "poison_res": 11 },
+      "requires": { "life": 18 },
+      "max_values": { "life": 20 },
+      "base_score": 8.4,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "11 Single Res / MF",
+      "any_prefix": { "cold_res": 11, "fire_res": 11, "lightning_res": 11, "poison_res": 11 },
+      "requires": { "mf": 6 },
+      "max_values": { "mf": 7 },
+      "base_score": 7.7,
+      "rune_value": "IST - GUL",
+      "tier_level": 1
+    },
+    {
+      "name": "10-11 Single Res / Good Suffix",
+      "any_prefix": { "cold_res": 10, "fire_res": 10, "lightning_res": 10, "poison_res": 10 },
+      "any_suffix": { "life": 15, "mf": 6, "fhr": 5, "frw": 3, "gold_find": 9 },
+      "max_values": {},
+      "base_score": 7.1,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "High Life + High Mana",
+      "requires": { "life": 18, "mana": 15 },
+      "max_values": { "life": 20, "mana": 17 },
+      "base_score": 9.2,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "Mid-High Life + Mana",
+      "requires": { "life": 15, "mana": 14 },
+      "max_values": { "life": 20, "mana": 17 },
+      "base_score": 8.2,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "Life + Mana (12+/12+)",
+      "requires": { "life": 12, "mana": 12 },
+      "max_values": { "life": 20, "mana": 17 },
+      "base_score": 7.1,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "451 Poison Damage",
+      "requires": { "poison_damage": 451 },
+      "max_values": { "poison_damage": 451 },
+      "base_score": 9.8,
+      "rune_value": "JAH+",
+      "tier_level": 2
+    },
+    {
+      "name": "313+ Poison Damage",
+      "requires": { "poison_damage": 313 },
+      "max_values": { "poison_damage": 451 },
+      "base_score": 8.6,
+      "rune_value": "VEX - LO",
+      "tier_level": 2
+    },
+    {
+      "name": "175 Poison + Good Suffix",
+      "requires": { "poison_damage": 175 },
+      "any_suffix": { "life": 15, "frw": 3, "fhr": 5, "mf": 6, "strength": 2, "dexterity": 2 },
+      "max_values": { "poison_damage": 175 },
+      "base_score": 7.2,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "High Lightning Damage (71+ max)",
+      "requires": { "lightning_damage_max": 71 },
+      "max_values": { "lightning_damage_max": 99 },
+      "base_score": 7.6,
+      "rune_value": "UM - LO",
+      "tier_level": 1
+    },
+    {
+      "name": "7% Magic Find (Clean)",
+      "requires": { "mf": 7 },
+      "max_values": { "mf": 7 },
+      "base_score": 7.0,
+      "rune_value": "UM",
+      "tier_level": 1
+    }
+  ],
+  "self_use_weights": {
+    "life": 0.32,
+    "mf": 0.90,
+    "all_res": 1.35,
+    "cold_res": 0.45,
+    "fire_res": 0.45,
+    "lightning_res": 0.45,
+    "poison_res": 0.35,
+    "max_damage": 1.2,
+    "attack_rating": 0.12,
+    "mana": 0.25,
+    "fhr": 0.75,
+    "frw": 0.95,
+    "gold_find": 0.40,
+    "poison_damage": 0.032,
+    "lightning_damage_max": 0.07,
+    "strength": 0.6,
+    "dexterity": 0.6
+  }
+}

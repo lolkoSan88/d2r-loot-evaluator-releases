@@ -1,0 +1,114 @@
+{
+  "rules": [
+    {
+      "name": "6 Max / AR / 30-35 Life",
+      "requires": {
+        "max_damage": 6,
+        "attack_rating": 35,
+        "life": 30
+      },
+      "max_values": {
+        "max_damage": 6,
+        "attack_rating": 48,
+        "life": 35
+      },
+      "base_score": 8.4,
+      "rune_value": "VEX - BER",
+      "tier_level": 2
+    },
+    {
+      "name": "6 Max / AR / 20-29 Life",
+      "requires": {
+        "max_damage": 6,
+        "attack_rating": 30,
+        "life": 20
+      },
+      "max_values": {
+        "max_damage": 6,
+        "attack_rating": 48,
+        "life": 29
+      },
+      "base_score": 7.6,
+      "rune_value": "IST - VEX",
+      "tier_level": 1
+    },
+    {
+      "name": "6 Max / AR / FHR, FRW or Stat",
+      "requires": {
+        "max_damage": 6,
+        "attack_rating": 35
+      },
+      "any_suffix": {
+        "fhr": 8,
+        "frw": 5,
+        "strength": 5,
+        "dexterity": 5
+      },
+      "max_values": {
+        "attack_rating": 48
+      },
+      "base_score": 7.3,
+      "rune_value": "UM - IST",
+      "tier_level": 1
+    },
+    {
+      "name": "8 All Res + 30-35 Life",
+      "requires": {
+        "all_res": 8,
+        "life": 30
+      },
+      "max_values": {
+        "life": 35
+      },
+      "base_score": 7.8,
+      "rune_value": "IST - LO",
+      "tier_level": 1
+    },
+    {
+      "name": "8 All Res + FHR / FRW / 20+ Life",
+      "requires": {
+        "all_res": 8
+      },
+      "any_suffix": {
+        "fhr": 8,
+        "frw": 5,
+        "life": 20
+      },
+      "max_values": {
+        "life": 29
+      },
+      "base_score": 7.1,
+      "rune_value": "UM - MAL",
+      "tier_level": 1
+    },
+    {
+      "name": "30+ Life / 30+ Mana",
+      "requires": {
+        "life": 30,
+        "mana": 30
+      },
+      "max_values": {
+        "life": 35,
+        "mana": 34
+      },
+      "base_score": 7.2,
+      "rune_value": "UM - IST",
+      "tier_level": 1
+    }
+  ],
+  "self_use_weights": {
+    "all_res": 0.8,
+    "max_damage": 0.9,
+    "attack_rating": 0.05,
+    "life": 0.18,
+    "mana": 0.12,
+    "fhr": 0.55,
+    "frw": 0.75,
+    "gold_find": 0.18,
+    "cold_res": 0.3,
+    "fire_res": 0.3,
+    "lightning_res": 0.3,
+    "strength": 0.45,
+    "dexterity": 0.45
+  }
+}
