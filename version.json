@@ -23,10 +23,10 @@
   }
  },
  "app": {
-  "version": "0.1.0",
-  "notes": "First release",
-  "size": 167089384,
-  "sha256": "4befddcb0d4bb29f061715eb042495cc161ec84976a3faf85a89e912a0c2719a",
-  "url": "https://github.com/lolkoSan88/d2r-loot-evaluator-releases/releases/download/v0.1.0/D2R_Loot_Evaluator_update.zip"
+  "version": "0.1.1",
+  "notes": "Test build for friends: charm prices from Traderie trades 04.12, claws/Superior armor rules.",
+  "size": 167113694,
+  "sha256": "092bbc4550a93d0c55972bde4b0e648fd9d84688ab00466058d45de038cca86a",
+  "url": "https://github.com/lolkoSan88/d2r-loot-evaluator-releases/releases/download/v0.1.1-test/D2R_Loot_Evaluator_update.zip"
  }
 }
