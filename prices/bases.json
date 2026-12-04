@@ -16,6 +16,9 @@
    }
   },
   "white": [
+   {"types": ["h2h", "h2h2"], "single3": ["Lightning Sentry", "Death Sentry"], "extras": ["Death Sentry", "Lightning Sentry", "Fade", "Weapon Block", "Mind Blast", "Shadow Master", "Wake of Fire", "Venom", "Dragon Flight", "Burst of Speed", "Phoenix Strike"], "extras_min": 2, "price": "Lo-Jah", "note": "+3 трап + {extras} (оценка)"},
+   {"types": ["h2h", "h2h2"], "single3": ["Lightning Sentry", "Death Sentry"], "extras": ["Death Sentry", "Lightning Sentry", "Fade", "Weapon Block", "Mind Blast", "Shadow Master", "Wake of Fire", "Venom", "Dragon Flight", "Burst of Speed", "Phoenix Strike"], "extras_min": 1, "price": "Ist-Ohm", "note": "+3 трап + {extras} (оценка)"},
+   {"types": ["h2h", "h2h2"], "single3": ["Lightning Sentry", "Death Sentry"], "price": "1-3 Ist", "note": "+3 трап, без ценных стаффмодов (оценка)"},
    {
     "bases": [
      "Giant Thresher",
