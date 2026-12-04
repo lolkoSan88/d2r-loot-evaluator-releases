@@ -2,20 +2,20 @@
  "prices": {
   "date": "2026-12-04",
   "files": {
-   "demand_nl_sc.json": "d907ad9a70fc54648877ef076f08ec255f08b2979d47986ef3a49f41597d0383",
-   "demand_l_sc.json": "76e3bd44e68e7f4171c321e89654fdd35dec63b4913c307944b30a82b48dbf11",
-   "demand_nl_hc.json": "a14f928fe59cb015ea94756251e6cd252b6005883836abffec36c9528d69fdf6",
-   "demand_l_hc.json": "9d34dc0b7f42abd08370f5a4b4b99c8387eb23f542ff62bf8b595a08bdc1a1a7",
-   "prices_traderie_nl_sc.json": "fb68b5d51a5a1a8ab3fbbdeab5f11d5e90072366e6e5237fccb7fd59c3266bd5",
+   "demand_nl_sc.json": "8c1a82b76b341196b75284edaf4a942c08267b331b058aaba1bd2202abea8bf9",
+   "demand_l_sc.json": "6d93da8030a97f3bcd19e4f54a26d0705ab08161ca4c2635a82eff32e7ba3080",
+   "demand_nl_hc.json": "9e5bfbf2a1486fece024c822360734bde578a919d6a2f31566d68e103a298db3",
+   "demand_l_hc.json": "755c9201485c016c0da575cb06737d81c568aacb091cb1ed809b1a10138e1ad8",
+   "prices_traderie_nl_sc.json": "58a9e5d561b08f563735bd5f5898a29d5bd55dce867a7eb0236e4c9ce0d3a9d4",
    "manual_prices.json": "583e2ded51882cd933133c7f3e8c18c6884150156faef14a0a32b716bcecbe88",
-   "runes.json": "ca97b82e686ed2219c9e0dc61c3ae289d4810f4e28d0a1aa765710ce58455c66",
+   "runes.json": "94a030df6e72a5f0fab15ae0e4dad18f5dda7efa8ae658b81f85008b87b9572d",
    "materials.json": "7494fd9dfb352e192470dde34ffe7efec5a1865a5425a056b1b9e6185c2cf592",
-   "charm_prices.json": "c8c2b4f8489e285efe69a32f5534285b5ee1077474511d98e1b3d5f5ed8016d7",
+   "charm_prices.json": "f1e39d5dc749704c31211638cebed7dcd36bea45c0be8119dc45502e928e68c8",
    "jewel_prices.json": "b872fbc4ff3ced3462c208a54ac4691a41eb5155fb1c647a972b68a1e7079ced",
    "jewelry_prices.json": "bb2113bd7c7e06919feaa77613f8f4a6b111a9bc1cb4c9c1ae8985d91961e119",
-   "magic_prices.json": "856495b9b10353809ed2416bcb6679d801d1adcc60c42829ac9847b6d48cb392",
-   "rare_prices.json": "e80073567ac07178e901c4c09cfd232849ac82db8827faa4d59bd5dad4c8a453",
-   "bases.json": "521eddbc7cbd620177efef6307ca51c8db984497058b776a064a3e8ebfd6f5f7",
+   "magic_prices.json": "a009f455e589f0dfebeb728bb30b22a950e27d1a371c250f199fff13655c0ea8",
+   "rare_prices.json": "ed8de26c204baa01b2742274e8a25ee06fb1918b84201752b6b39f40c2cf78b5",
+   "bases.json": "25550eede8f3eeba3593c2a5efad1b70b5f41341592de780822a95bf4eb9d8db",
    "grand_charms.json": "c2eea5a86fd5bbdf3e38be8b00dac4b969254bed7a3765bf347443fa98d80d1a",
    "large_charms.json": "516e871caf093f1e9e248d68b0eb0aa2003a5e1e64448799b80474e9726013e8",
    "small_charms.json": "d6807ea818aaa46e2d48f4be5e7b8f8d70364bad57a9be62141c35142bb9958d",
@@ -23,10 +23,10 @@
   }
  },
  "app": {
-  "version": "0.1.1",
-  "notes": "Test build for friends: charm prices from Traderie trades 04.12, claws/Superior armor rules.",
-  "size": 167113694,
-  "sha256": "092bbc4550a93d0c55972bde4b0e648fd9d84688ab00466058d45de038cca86a",
-  "url": "https://github.com/lolkoSan88/d2r-loot-evaluator-releases/releases/download/v0.1.1-test/D2R_Loot_Evaluator_update.zip"
+  "version": "0.1.2",
+  "notes": "0.1.2 test: trading site choice for F10 (Traderie / diablo2.io / d2jsp), tray double-click opens settings, OCR fixes.",
+  "size": 167117794,
+  "sha256": "175133e65cdba7095c07e198111266ceef2d6194c7eac734c28eb809158188c2",
+  "url": "https://github.com/lolkoSan88/d2r-loot-evaluator-releases/releases/download/v0.1.2-test/D2R_Loot_Evaluator_update.zip"
  }
 }

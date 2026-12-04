@@ -1,5 +1,5 @@
 {
- "_comment": "Ходовые комбинации чармов. price_text - цена текстом (PA / руны), показывается как ≈ цена; value_text - то же, но как Value; ist - число в Ist. Берётся ПЕРВАЯ подходящая запись сверху (от конкретной к общей). Источник: сделки Traderie 04.12.2026 (PC SC NL, note = Traderie) + старые оценки Gemini/Vova. Правь здесь, перезапуск оверлея. _skillers_todo: скиллеры по деревьям, пока не используются (парсер не знает дерево). gheeds: цена Gheed's по MF, берётся первая запись с min_mf <= MF (сверху вниз). skillers: Grand-чармы со скиллами; kw - ключевые слова в строке скилла, подходящая запись с наибольшей суммой requires; запись без kw - общий случай.",
+ "_comment": "Ходовые комбинации чармов. price_text - цена текстом (PA / руны), показывается как ≈ цена; value_text - то же, но как Value; ist - число в Ist. Берётся ПЕРВАЯ подходящая запись сверху (от конкретной к общей). Источник: сделки 04.12.2026 (PC SC NL, note = рынок) + старые оценки Gemini/Vova. Правь здесь, перезапуск оверлея. _skillers_todo: скиллеры по деревьям, пока не используются (парсер не знает дерево). gheeds: цена Gheed's по MF, берётся первая запись с min_mf <= MF (сверху вниз). skillers: Grand-чармы со скиллами; kw - ключевые слова в строке скилла, подходящая запись с наибольшей суммой requires; запись без kw - общий случай.",
  "small": [
   {
    "name": "3 Max Dmg + 20 AR + 20 Life (3/20/20)",
@@ -10,7 +10,7 @@
    },
    "price_text": "45-55 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n5, 45-64 Jah"
+   "note": "рынок 04.12: n5, 45-64 Jah"
   },
   {
    "name": "3 Max Dmg + 15+ AR + 15+ Life",
@@ -21,7 +21,7 @@
    },
    "price_text": "1-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: 16-18 Life ~1 Jah, мало сделок"
+   "note": "рынок 04.12: 16-18 Life ~1 Jah, мало сделок"
   },
   {
    "name": "5 All Res + 20 Life",
@@ -31,7 +31,7 @@
    },
    "price_text": "15-17 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n11, медиана 16 Jah"
+   "note": "рынок 04.12: n11, медиана 16 Jah"
   },
   {
    "name": "5 All Res + 17+ Life",
@@ -41,7 +41,7 @@
    },
    "price_text": "2-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3"
+   "note": "рынок 04.12: n3"
   },
   {
    "name": "7% MF + 5 All Res (7/5)",
@@ -51,7 +51,7 @@
    },
    "price_text": "7-10 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n6, медиана 8 Jah"
+   "note": "рынок 04.12: n6, медиана 8 Jah"
   },
   {
    "name": "6% MF + 5 All Res",
@@ -61,7 +61,7 @@
    },
    "price_text": "2-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n11"
+   "note": "рынок 04.12: n11"
   },
   {
    "name": "7% MF + 4 All Res",
@@ -71,7 +71,7 @@
    },
    "price_text": "1-1.4 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n4"
+   "note": "рынок 04.12: n4"
   },
   {
    "name": "3% FRW + 3 Max Dmg + 18+ AR",
@@ -82,7 +82,7 @@
    },
    "price_text": "1-1.5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n7"
+   "note": "рынок 04.12: n7"
   },
   {
    "name": "5% FHR + 3 Max Dmg + 15+ AR",
@@ -103,7 +103,7 @@
    },
    "price_text": "Ber - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3"
+   "note": "рынок 04.12: n3"
   },
   {
    "name": "5% FHR + 5 All Res (5/5)",
@@ -123,7 +123,7 @@
    },
    "price_text": "1-2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n6"
+   "note": "рынок 04.12: n6"
   },
   {
    "name": "20 Life + 11% Fire Res",
@@ -133,7 +133,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n11"
+   "note": "рынок 04.12: n11"
   },
   {
    "name": "19 Life + 11% Lightning Res",
@@ -143,7 +143,7 @@
    },
    "price_text": "Ber - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n6"
+   "note": "рынок 04.12: n6"
   },
   {
    "name": "20 Life + 10-11% Res",
@@ -158,7 +158,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12: Cold 11 n17, Fire/Light 10; Poison 11 ~Ohm"
+   "note": "рынок 04.12: Cold 11 n17, Fire/Light 10; Poison 11 ~Ohm"
   },
   {
    "name": "17-19 Life + 10+ Res",
@@ -173,7 +173,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12: мало сделок"
+   "note": "рынок 04.12: мало сделок"
   },
   {
    "name": "19+ Life + 15+ Mana",
@@ -183,7 +183,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12: 20/15 n7, 19/17 n6"
+   "note": "рынок 04.12: 20/15 n7, 19/17 n6"
   },
   {
    "name": "7% MF + 15+ Mana",
@@ -193,7 +193,7 @@
    },
    "price_text": "Ber - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3"
+   "note": "рынок 04.12: n3"
   },
   {
    "name": "7% MF + 10+ Single Res",
@@ -208,7 +208,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12: n17"
+   "note": "рынок 04.12: n17"
   },
   {
    "name": "6% MF + 11% Single Res",
@@ -223,7 +223,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3"
+   "note": "рынок 04.12: n3"
   },
   {
    "name": "6% MF + 10% Single Res",
@@ -238,7 +238,7 @@
    },
    "price_text": "Vex",
    "tier_level": 2,
-   "note": "Traderie 04.12: n4"
+   "note": "рынок 04.12: n4"
   },
   {
    "name": "5% FHR + 10+ Single Res",
@@ -358,7 +358,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n5"
+   "note": "рынок 04.12: n5"
   },
   {
    "name": "6 Max Dmg + 40+ AR + 30+ Life",
@@ -413,7 +413,7 @@
    },
    "price_text": "2-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3, 2 Jah"
+   "note": "рынок 04.12: n3, 2 Jah"
   },
   {
    "name": "15 All Res",
@@ -422,7 +422,7 @@
    },
    "price_text": "2 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12: n9"
+   "note": "рынок 04.12: n9"
   }
  ],
  "gheeds": [
@@ -454,7 +454,7 @@
    "requires": {},
    "price_text": "Vex",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 12% FHR",
@@ -466,7 +466,7 @@
    },
    "price_text": "Ber - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 35+ Life",
@@ -478,7 +478,7 @@
    },
    "price_text": "4 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 38+ Life",
@@ -490,7 +490,7 @@
    },
    "price_text": "6-7 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 40+ Life",
@@ -502,7 +502,7 @@
    },
    "price_text": "8 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 41+ Life",
@@ -514,7 +514,7 @@
    },
    "price_text": "10 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 42+ Life",
@@ -526,7 +526,7 @@
    },
    "price_text": "11-12 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Eldritch (Warlock) + 45+ Life",
@@ -538,7 +538,7 @@
    },
    "price_text": "35-40 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) plain",
@@ -548,7 +548,7 @@
    "requires": {},
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 12% FHR",
@@ -560,7 +560,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 35+ Life",
@@ -572,7 +572,7 @@
    },
    "price_text": "4 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 37+ Life",
@@ -584,7 +584,7 @@
    },
    "price_text": "5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 39+ Life",
@@ -596,7 +596,7 @@
    },
    "price_text": "9 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 40+ Life",
@@ -608,7 +608,7 @@
    },
    "price_text": "13 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 42+ Life",
@@ -620,7 +620,7 @@
    },
    "price_text": "14 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 44+ Life",
@@ -632,7 +632,7 @@
    },
    "price_text": "24 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Chaos (Warlock) + 45+ Life",
@@ -644,7 +644,7 @@
    },
    "price_text": "25-30 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Demon (Warlock) plain",
@@ -654,7 +654,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Demon (Warlock) + 12% FHR",
@@ -666,7 +666,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Demon (Warlock) + 37+ Life",
@@ -678,7 +678,7 @@
    },
    "price_text": "1-2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Demon (Warlock) + 40+ Life",
@@ -690,7 +690,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Demon (Warlock) + 44+ Life",
@@ -702,7 +702,7 @@
    },
    "price_text": "5-6 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Demon (Warlock) + 45+ Life",
@@ -714,7 +714,7 @@
    },
    "price_text": "16 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat plain",
@@ -725,7 +725,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat + 12% FHR",
@@ -738,7 +738,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat + 35+ Life",
@@ -751,7 +751,7 @@
    },
    "price_text": "Lo - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat + 37+ Life",
@@ -764,7 +764,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat + 43+ Life",
@@ -777,7 +777,7 @@
    },
    "price_text": "4 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat + 44+ Life",
@@ -790,7 +790,7 @@
    },
    "price_text": "8 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Combat + 45+ Life",
@@ -803,7 +803,7 @@
    },
    "price_text": "8-10 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Offensive Auras plain",
@@ -813,7 +813,7 @@
    "requires": {},
    "price_text": "4-8 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Offensive Auras + 12% FHR",
@@ -825,7 +825,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Offensive Auras + 35+ Life",
@@ -837,7 +837,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Offensive Auras + 40+ Life",
@@ -849,7 +849,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Offensive Auras + 43+ Life",
@@ -861,7 +861,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Defensive Auras plain",
@@ -871,7 +871,7 @@
    "requires": {},
    "price_text": "3-5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Defensive Auras + 12% FHR",
@@ -883,7 +883,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Defensive Auras + 38+ Life",
@@ -895,7 +895,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Defensive Auras + 42+ Life",
@@ -907,7 +907,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Paladin Defensive Auras + 45+ Life",
@@ -919,7 +919,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Combat plain",
@@ -930,7 +930,7 @@
    "requires": {},
    "price_text": "5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Combat + 12% FHR",
@@ -943,7 +943,7 @@
    },
    "price_text": "10 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Combat + 35+ Life",
@@ -956,7 +956,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Combat + 40+ Life",
@@ -969,7 +969,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Combat + 43+ Life",
@@ -982,7 +982,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Combat + 45+ Life",
@@ -995,7 +995,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Masteries plain",
@@ -1005,7 +1005,7 @@
    "requires": {},
    "price_text": "3-5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Masteries + 12% FHR",
@@ -1017,7 +1017,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Masteries + 39+ Life",
@@ -1029,7 +1029,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Masteries + 42+ Life",
@@ -1041,7 +1041,7 @@
    },
    "price_text": "Vex",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Masteries + 44+ Life",
@@ -1053,7 +1053,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Masteries + 45+ Life",
@@ -1065,7 +1065,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Warcries plain",
@@ -1075,7 +1075,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Warcries + 12% FHR",
@@ -1087,7 +1087,7 @@
    },
    "price_text": "Vex",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Warcries + 40+ Life",
@@ -1099,7 +1099,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Warcries + 41+ Life",
@@ -1111,7 +1111,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Barbarian Warcries + 45+ Life",
@@ -1123,7 +1123,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Traps plain",
@@ -1133,7 +1133,7 @@
    "requires": {},
    "price_text": "10 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Traps + 12% FHR",
@@ -1145,7 +1145,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Traps + 38+ Life",
@@ -1157,7 +1157,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Traps + 44+ Life",
@@ -1169,7 +1169,7 @@
    },
    "price_text": "1.5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Traps + 45+ Life",
@@ -1181,7 +1181,7 @@
    },
    "price_text": "7 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Shadow Disciplines plain",
@@ -1191,7 +1191,7 @@
    "requires": {},
    "price_text": "3-5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Shadow Disciplines + 12% FHR",
@@ -1203,7 +1203,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Shadow Disciplines + 37+ Life",
@@ -1215,7 +1215,7 @@
    },
    "price_text": "Vex",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Shadow Disciplines + 40+ Life",
@@ -1227,7 +1227,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Shadow Disciplines + 42+ Life",
@@ -1239,7 +1239,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Shadow Disciplines + 45+ Life",
@@ -1251,7 +1251,7 @@
    },
    "price_text": "5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Martial Arts plain",
@@ -1261,7 +1261,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Martial Arts + 12% FHR",
@@ -1273,7 +1273,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Martial Arts + 36+ Life",
@@ -1285,7 +1285,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Martial Arts + 38+ Life",
@@ -1297,7 +1297,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Martial Arts + 44+ Life",
@@ -1309,7 +1309,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Assassin Martial Arts + 45+ Life",
@@ -1321,7 +1321,7 @@
    },
    "price_text": "7 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Bow and Crossbow plain",
@@ -1331,7 +1331,7 @@
    "requires": {},
    "price_text": "1-3 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Bow and Crossbow + 12% FHR",
@@ -1343,7 +1343,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Bow and Crossbow + 42+ Life",
@@ -1355,7 +1355,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Passive and Magic plain",
@@ -1365,7 +1365,7 @@
    "requires": {},
    "price_text": "1-3 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Passive and Magic + 12% FHR",
@@ -1377,7 +1377,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Passive and Magic + 39+ Life",
@@ -1389,7 +1389,7 @@
    },
    "price_text": "Vex",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Passive and Magic + 43+ Life",
@@ -1401,7 +1401,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Passive and Magic + 44+ Life",
@@ -1413,7 +1413,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Passive and Magic + 45+ Life",
@@ -1425,7 +1425,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Javelin and Spear plain",
@@ -1435,7 +1435,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Javelin and Spear + 12% FHR",
@@ -1447,7 +1447,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Javelin and Spear + 43+ Life",
@@ -1459,7 +1459,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Javelin and Spear + 44+ Life",
@@ -1471,7 +1471,7 @@
    },
    "price_text": "5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Amazon Javelin and Spear + 45+ Life",
@@ -1483,7 +1483,7 @@
    },
    "price_text": "13 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Summoning plain",
@@ -1494,7 +1494,7 @@
    "requires": {},
    "price_text": "10 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Summoning + 12% FHR",
@@ -1507,7 +1507,7 @@
    },
    "price_text": "10 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Summoning + 45+ Life",
@@ -1520,7 +1520,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Shape Shifting plain",
@@ -1530,7 +1530,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Shape Shifting + 12% FHR",
@@ -1542,7 +1542,7 @@
    },
    "price_text": "2 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Shape Shifting + 40+ Life",
@@ -1554,7 +1554,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Shape Shifting + 44+ Life",
@@ -1566,7 +1566,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Shape Shifting + 45+ Life",
@@ -1578,7 +1578,7 @@
    },
    "price_text": "6 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Elemental plain",
@@ -1588,7 +1588,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Elemental + 12% FHR",
@@ -1600,7 +1600,7 @@
    },
    "price_text": "2 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Elemental + 35+ Life",
@@ -1612,7 +1612,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Elemental + 38+ Life",
@@ -1624,7 +1624,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Elemental + 42+ Life",
@@ -1636,7 +1636,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Druid Elemental + 45+ Life",
@@ -1648,7 +1648,7 @@
    },
    "price_text": "9 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Curses plain",
@@ -1658,7 +1658,7 @@
    "requires": {},
    "price_text": "3-5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Curses + 12% FHR",
@@ -1670,7 +1670,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Curses + 36+ Life",
@@ -1682,7 +1682,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Curses + 45+ Life",
@@ -1694,7 +1694,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Poison and Bone plain",
@@ -1704,7 +1704,7 @@
    "requires": {},
    "price_text": "3-5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Poison and Bone + 12% FHR",
@@ -1716,7 +1716,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Poison and Bone + 36+ Life",
@@ -1728,7 +1728,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Poison and Bone + 40+ Life",
@@ -1740,7 +1740,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Poison and Bone + 45+ Life",
@@ -1752,7 +1752,7 @@
    },
    "price_text": "13 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Summoning plain",
@@ -1763,7 +1763,7 @@
    "requires": {},
    "price_text": "3-5 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Summoning + 12% FHR",
@@ -1776,7 +1776,7 @@
    },
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Summoning + 43+ Life",
@@ -1789,7 +1789,7 @@
    },
    "price_text": "Lo - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Necromancer Summoning + 45+ Life",
@@ -1802,7 +1802,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire plain",
@@ -1813,7 +1813,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire + 12% FHR",
@@ -1826,7 +1826,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire + 35+ Life",
@@ -1839,7 +1839,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire + 37+ Life",
@@ -1852,7 +1852,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire + 40+ Life",
@@ -1865,7 +1865,7 @@
    },
    "price_text": "1.5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire + 42+ Life",
@@ -1878,7 +1878,7 @@
    },
    "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Fire + 45+ Life",
@@ -1891,7 +1891,7 @@
    },
    "price_text": "8 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Lightning plain",
@@ -1902,7 +1902,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Lightning + 12% FHR",
@@ -1915,7 +1915,7 @@
    },
    "price_text": "Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Lightning + 35+ Life",
@@ -1928,7 +1928,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Lightning + 40+ Life",
@@ -1941,7 +1941,7 @@
    },
    "price_text": "2.5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Lightning + 45+ Life",
@@ -1954,7 +1954,7 @@
    },
    "price_text": "10-20 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Cold plain",
@@ -1965,7 +1965,7 @@
    "requires": {},
    "price_text": "1 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Cold + 12% FHR",
@@ -1978,7 +1978,7 @@
    },
    "price_text": "Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Cold + 39+ Life",
@@ -1991,7 +1991,7 @@
    },
    "price_text": "1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Cold + 40+ Life",
@@ -2004,7 +2004,7 @@
    },
    "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Cold + 44+ Life",
@@ -2017,7 +2017,7 @@
    },
    "price_text": "4-5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "+1 Sorceress Cold + 45+ Life",
@@ -2030,7 +2030,7 @@
    },
    "price_text": "9 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   },
   {
    "name": "Skiller plain",
@@ -2038,7 +2038,7 @@
    "requires": {},
    "price_text": "4-12 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "рынок 04.12"
   }
  ]
 }

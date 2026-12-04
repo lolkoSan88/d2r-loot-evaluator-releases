@@ -3,7 +3,7 @@
 "source": "traderie.com D2R listings API (public, first 50 newest listings per item; API gives no more without login)",
 "snapshot": "2026-11-19 ~17:50 America/Toronto",
 "mode": "Softcore, Non-Ladder, PC, non-ethereal, priced only in runes",
-"unit": "Traderie 'High Rune Value' (Gul~0.25, Ist~0.16); NOT same scale as runes.json (convert before use)",
+"unit": "рынок 'High Rune Value' (Gul~0.25, Ist~0.16); NOT same scale as runes.json (convert before use)",
 "format": "[n, p10, p25, median, p75, n_last60min, median_last60min]",
 "warning": "listings are not filtered by stats: low percentiles include bait/bad rolls. Median is the safest; p25 = realistic 'cheap' price.",
 "snapshot_2": "2026-11-20 04:10 America/Toronto: +235 uniques/sets via browser (listings API, first 50, PC/SC/NL, non-eth, runes-only); rows reduced: [n,p25,p25,p25,p25,n60,med60]; items with p25<0.1 omitted"

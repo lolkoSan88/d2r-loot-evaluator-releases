@@ -1,5 +1,5 @@
 {
- "_comment": "Ценные ЖЁЛТЫЕ вещи (кроме колец и амулетов: они в jewelry_prices.json), PC/SC/NL. ОЦЕНКА по правилам комьюнити (форум Blizzard, almarsguides, листинги продавцов 2025-26), не Traderie: правь цены здесь. Формат как magic_prices.json. Доп. ключи: skills = max(tab_skills, class_skills, all_skills); res_n20 = сколько резистов (fire/cold/light/poison) от 20% (All Res считается в каждый). Короны: +2 к классу (class_skills) дороже +2 к ветке (tab_skills). single: одиночные навыки класса {«имя навыка»: минимум} (staffmods на классовых вещах, +1..+3). 25.11: цены корон — по сделкам Traderie (снимок 23-25.11).",
+ "_comment": "Ценные ЖЁЛТЫЕ вещи (кроме колец и амулетов: они в jewelry_prices.json), PC/SC/NL. ОЦЕНКА по правилам комьюнити (форум Blizzard, almarsguides, листинги продавцов 2025-26), не по сделкам: правь цены здесь. Формат как magic_prices.json. Доп. ключи: skills = max(tab_skills, class_skills, all_skills); res_n20 = сколько резистов (fire/cold/light/poison) от 20% (All Res считается в каждый). Короны: +2 к классу (class_skills) дороже +2 к ветке (tab_skills). single: одиночные навыки класса {«имя навыка»: минимум} (staffmods на классовых вещах, +1..+3). 25.11: цены корон — по сделкам (снимок 23-25.11).",
  "rules": [
   {
    "name": "Trap claw 3 LS + 3 DS",

@@ -1,6 +1,6 @@
 {
  "rules": {
-  "_comment": "Правила отсева белых баз (Vova, 24.11). Копья (spea) и древковое (pole): неэфирные на продажу не годятся. eth_only: база ценна только эфирной и с этими сокетами. 25.11: white — правила белых баз сверху вниз, первое совпадение (отсев — Gemini, цены — сделки Traderie 25.11, PC SC NL). Ключи: bases/types, sockets, eth, ed [мин,макс] (Superior ED), ar (мин), superior, low_quality, tab_max (макс. +ветка), single3 (любой из навыков +3) → price+note или vendor (причина).",
+  "_comment": "Правила отсева белых баз (Vova, 24.11). Копья (spea) и древковое (pole): неэфирные на продажу не годятся. eth_only: база ценна только эфирной и с этими сокетами. 25.11: white — правила белых баз сверху вниз, первое совпадение (отсев — Gemini, цены — сделки 25.11, PC SC NL). Ключи: bases/types, sockets, eth, ed [мин,макс] (Superior ED), ar (мин), superior, low_quality, tab_max (макс. +ветка), single3 (любой из навыков +3) → price+note или vendor (причина).",
   "non_eth_vendor_types": {
    "spea": "неэфирное копьё не продаётся",
    "pole": "неэфирное древковое не продаётся"
