@@ -1,6 +1,31 @@
 {
- "_comment": "Ходовые комбинации чармов. price_text - цена текстом (PA / руны), показывается как ≈ цена; value_text - то же, но как Value; ist - число в Ist. Берётся ПЕРВАЯ подходящая запись сверху (от конкретной к общей). Источник: сделки Traderie 04.12.2026 (PC SC NL, note = Traderie) + старые оценки Gemini/Vova. Правь здесь, перезапуск оверлея. _skillers_todo: скиллеры по деревьям, пока не используются (парсер не знает дерево). gheeds: цена Gheed's по MF, берётся первая запись с min_mf <= MF (сверху вниз). skillers: Grand-чармы со скиллами; kw - ключевые слова в строке скилла, подходящая запись с наибольшей суммой requires; запись без kw - общий случай.",
+ "_comment": "Ходовые комбинации чармов. price_text - цена текстом (PA / руны), показывается как ≈ цена; value_text - то же, но как Value; ist - число в Ist. Берётся ПЕРВАЯ подходящая запись сверху (от конкретной к общей). Источник: Gemini (ноябрь 2026, оценки, уверенность в note) + цены Vova. Правь здесь, перезапуск оверлея. _skillers_todo: скиллеры по деревьям, пока не используются (парсер не знает дерево). gheeds: цена Gheed's по MF, берётся первая запись с min_mf <= MF (сверху вниз). skillers: Grand-чармы со скиллами; kw - ключевые слова в строке скилла, подходящая запись с наибольшей суммой requires; запись без kw - общий случай.",
  "small": [
+  {
+   "name": "5 All Res + 20 Life",
+   "requires": {
+    "all_res": 5,
+    "life": 20
+   },
+   "price_text": "20-30 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: high"
+  },
+  {
+   "name": "20 Life + 11% Res",
+   "requires": {
+    "life": 20
+   },
+   "any_of": {
+    "fire_res": 11,
+    "cold_res": 11,
+    "lightning_res": 11,
+    "poison_res": 11
+   },
+   "price_text": "Lo - 2 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
   {
    "name": "3 Max Dmg + 20 AR + 20 Life (3/20/20)",
    "requires": {
@@ -8,70 +33,20 @@
     "attack_rating": 20,
     "life": 20
    },
-   "price_text": "45-55 Jah",
+   "price_text": "48-100+ Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n5, 45-64 Jah"
+   "note": "Gemini, уверенность: high"
   },
   {
-   "name": "3 Max Dmg + 15+ AR + 15+ Life",
+   "name": "3 Max / 15+ AR / 7% MF",
    "requires": {
     "max_damage": 3,
     "attack_rating": 15,
-    "life": 15
+    "mf": 7
    },
-   "price_text": "1-3 Jah",
+   "price_text": "2-3 Ist",
    "tier_level": 2,
-   "note": "Traderie 04.12: 16-18 Life ~1 Jah, мало сделок"
-  },
-  {
-   "name": "5 All Res + 20 Life",
-   "requires": {
-    "all_res": 5,
-    "life": 20
-   },
-   "price_text": "15-17 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n11, медиана 16 Jah"
-  },
-  {
-   "name": "5 All Res + 17+ Life",
-   "requires": {
-    "all_res": 5,
-    "life": 17
-   },
-   "price_text": "2-3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n3"
-  },
-  {
-   "name": "7% MF + 5 All Res (7/5)",
-   "requires": {
-    "mf": 7,
-    "all_res": 5
-   },
-   "price_text": "7-10 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n6, медиана 8 Jah"
-  },
-  {
-   "name": "6% MF + 5 All Res",
-   "requires": {
-    "mf": 6,
-    "all_res": 5
-   },
-   "price_text": "2-3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n11"
-  },
-  {
-   "name": "7% MF + 4 All Res",
-   "requires": {
-    "mf": 7,
-    "all_res": 4
-   },
-   "price_text": "1-1.4 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n4"
+   "note": "PureDiablo: 2-3 Ist"
   },
   {
    "name": "3% FRW + 3 Max Dmg + 18+ AR",
@@ -80,9 +55,9 @@
     "max_damage": 3,
     "attack_rating": 18
    },
-   "price_text": "1-1.5 Jah",
+   "price_text": "1-2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n7"
+   "note": "Gemini, уверенность: high"
   },
   {
    "name": "5% FHR + 3 Max Dmg + 15+ AR",
@@ -96,59 +71,19 @@
    "note": "Gemini, уверенность: medium"
   },
   {
-   "name": "5 All Res + 3% FRW (3/5)",
-   "requires": {
-    "frw": 3,
-    "all_res": 5
-   },
-   "price_text": "Ber - Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n3"
-  },
-  {
-   "name": "5% FHR + 5 All Res (5/5)",
-   "requires": {
-    "fhr": 5,
-    "all_res": 5
-   },
-   "price_text": "1-3 Jah",
-   "tier_level": 2,
-   "note": "Gemini, уверенность: low"
-  },
-  {
-   "name": "20 Life + 11% Lightning Res",
-   "requires": {
-    "life": 20,
-    "lightning_res": 11
-   },
-   "price_text": "1-2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n6"
-  },
-  {
-   "name": "20 Life + 11% Fire Res",
-   "requires": {
-    "life": 20,
-    "fire_res": 11
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n11"
-  },
-  {
-   "name": "19 Life + 11% Lightning Res",
+   "name": "19+ Life + 16+ Mana (20/17)",
    "requires": {
     "life": 19,
-    "lightning_res": 11
+    "mana": 16
    },
-   "price_text": "Ber - Jah",
+   "price_text": "1-3 Ber",
    "tier_level": 2,
-   "note": "Traderie 04.12: n6"
+   "note": "Gemini, уверенность: medium"
   },
   {
-   "name": "20 Life + 10-11% Res",
+   "name": "19+ Life + 10+ Single Res",
    "requires": {
-    "life": 20
+    "life": 19
    },
    "any_of": {
     "fire_res": 10,
@@ -156,34 +91,9 @@
     "lightning_res": 10,
     "poison_res": 10
    },
-   "price_text": "Lo",
+   "price_text": "Lo - 2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: Cold 11 n17, Fire/Light 10; Poison 11 ~Ohm"
-  },
-  {
-   "name": "17-19 Life + 10+ Res",
-   "requires": {
-    "life": 17
-   },
-   "any_of": {
-    "fire_res": 10,
-    "cold_res": 10,
-    "lightning_res": 10,
-    "poison_res": 10
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12: мало сделок"
-  },
-  {
-   "name": "19+ Life + 15+ Mana",
-   "requires": {
-    "life": 19,
-    "mana": 15
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12: 20/15 n7, 19/17 n6"
+   "note": "Gemini, уверенность: medium"
   },
   {
    "name": "7% MF + 15+ Mana",
@@ -191,9 +101,9 @@
     "mf": 7,
     "mana": 15
    },
-   "price_text": "Ber - Jah",
+   "price_text": "Vex - Lo",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3"
+   "note": "Gemini, уверенность: low"
   },
   {
    "name": "7% MF + 10+ Single Res",
@@ -206,39 +116,9 @@
     "lightning_res": 10,
     "poison_res": 10
    },
-   "price_text": "Lo",
+   "price_text": "Ist - Ohm",
    "tier_level": 2,
-   "note": "Traderie 04.12: n17"
-  },
-  {
-   "name": "6% MF + 11% Single Res",
-   "requires": {
-    "mf": 6
-   },
-   "any_of": {
-    "fire_res": 11,
-    "cold_res": 11,
-    "lightning_res": 11,
-    "poison_res": 11
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n3"
-  },
-  {
-   "name": "6% MF + 10% Single Res",
-   "requires": {
-    "mf": 6
-   },
-   "any_of": {
-    "fire_res": 10,
-    "cold_res": 10,
-    "lightning_res": 10,
-    "poison_res": 10
-   },
-   "price_text": "Vex",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n4"
+   "note": "Gemini, уверенность: low"
   },
   {
    "name": "5% FHR + 10+ Single Res",
@@ -279,6 +159,36 @@
    "price_text": "Ist - Vex",
    "tier_level": 2,
    "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "7% MF + 5 All Res (7/5)",
+   "requires": {
+    "mf": 7,
+    "all_res": 5
+   },
+   "price_text": "2-4 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: medium"
+  },
+  {
+   "name": "5% FHR + 5 All Res (5/5)",
+   "requires": {
+    "fhr": 5,
+    "all_res": 5
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
+  },
+  {
+   "name": "3% FRW + 5 All Res (3/5)",
+   "requires": {
+    "frw": 3,
+    "all_res": 5
+   },
+   "price_text": "1-3 Jah",
+   "tier_level": 2,
+   "note": "Gemini, уверенность: low"
   },
   {
    "name": "377+ Poison Damage",
@@ -350,17 +260,6 @@
  ],
  "large": [
   {
-   "name": "6 Max Dmg + 45+ AR + 5% FRW",
-   "requires": {
-    "max_damage": 6,
-    "attack_rating": 45,
-    "frw": 5
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12: n5"
-  },
-  {
    "name": "6 Max Dmg + 40+ AR + 30+ Life",
    "requires": {
     "max_damage": 6,
@@ -406,23 +305,14 @@
    "note": "Gemini, уверенность: high"
   },
   {
-   "name": "15 All Res + 43+ Life",
+   "name": "15 All Res + 45 Life",
    "requires": {
     "all_res": 15,
-    "life": 43
+    "life": 45
    },
-   "price_text": "2-3 Jah",
+   "price_text": "3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12: n3, 2 Jah"
-  },
-  {
-   "name": "15 All Res",
-   "requires": {
-    "all_res": 15
-   },
-   "price_text": "2 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12: n9"
+   "note": "Gemini, уверенность: high"
   }
  ],
  "gheeds": [
@@ -447,274 +337,142 @@
  ],
  "skillers": [
   {
-   "name": "+1 Eldritch (Warlock) plain",
+   "name": "+1 Eldritch Skills (Warlock) plain",
    "kw": [
     "eldritch"
    ],
    "requires": {},
-   "price_text": "Vex",
+   "price_text": "1-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Eldritch (Warlock) + 12% FHR",
+   "name": "+1 Eldritch Skills (Warlock) + 30+ Life",
    "kw": [
     "eldritch"
    ],
    "requires": {
-    "fhr": 12
+    "life": 30
    },
-   "price_text": "Ber - Jah",
+   "price_text": "1-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "+1 Eldritch (Warlock) + 35+ Life",
+   "name": "+1 Eldritch Skills (Warlock) + 35+ Life",
    "kw": [
     "eldritch"
    ],
    "requires": {
     "life": 35
    },
-   "price_text": "4 Jah",
+   "price_text": "3-5 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "+1 Eldritch (Warlock) + 38+ Life",
-   "kw": [
-    "eldritch"
-   ],
-   "requires": {
-    "life": 38
-   },
-   "price_text": "6-7 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Eldritch (Warlock) + 40+ Life",
+   "name": "+1 Eldritch Skills (Warlock) + 40+ Life",
    "kw": [
     "eldritch"
    ],
    "requires": {
     "life": 40
    },
-   "price_text": "8 Jah",
+   "price_text": "6-9 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Eldritch (Warlock) + 41+ Life",
-   "kw": [
-    "eldritch"
-   ],
-   "requires": {
-    "life": 41
-   },
-   "price_text": "10 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Eldritch (Warlock) + 42+ Life",
-   "kw": [
-    "eldritch"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "11-12 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Eldritch (Warlock) + 45+ Life",
+   "name": "+1 Eldritch Skills (Warlock) + 45 Life",
    "kw": [
     "eldritch"
    ],
    "requires": {
     "life": 45
    },
-   "price_text": "35-40 Jah",
+   "price_text": "15-20+ Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Chaos (Warlock) plain",
+   "name": "+1 Chaos Skills (Warlock) plain",
    "kw": [
     "chaos"
    ],
    "requires": {},
-   "price_text": "Ohm",
+   "price_text": "Vex - 1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "+1 Chaos (Warlock) + 12% FHR",
+   "name": "+1 Chaos Skills (Warlock) + 12% FHR",
    "kw": [
     "chaos"
    ],
    "requires": {
     "fhr": 12
    },
-   "price_text": "1 Jah",
+   "price_text": "2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Chaos (Warlock) + 35+ Life",
-   "kw": [
-    "chaos"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "4 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Chaos (Warlock) + 37+ Life",
-   "kw": [
-    "chaos"
-   ],
-   "requires": {
-    "life": 37
-   },
-   "price_text": "5 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Chaos (Warlock) + 39+ Life",
-   "kw": [
-    "chaos"
-   ],
-   "requires": {
-    "life": 39
-   },
-   "price_text": "9 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Chaos (Warlock) + 40+ Life",
-   "kw": [
-    "chaos"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "13 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Chaos (Warlock) + 42+ Life",
-   "kw": [
-    "chaos"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "14 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Chaos (Warlock) + 44+ Life",
-   "kw": [
-    "chaos"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "24 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Chaos (Warlock) + 45+ Life",
+   "name": "+1 Chaos Skills (Warlock) + 45 Life",
    "kw": [
     "chaos"
    ],
    "requires": {
     "life": 45
    },
-   "price_text": "25-30 Jah",
+   "price_text": "15-20 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Demon (Warlock) plain",
+   "name": "+1 Demon Skills (Warlock) plain",
    "kw": [
     "demon"
    ],
    "requires": {},
-   "price_text": "1 Ist",
+   "price_text": "1-2 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Demon (Warlock) + 12% FHR",
+   "name": "+1 Demon Skills (Warlock) + 30+ Life",
    "kw": [
     "demon"
    ],
    "requires": {
-    "fhr": 12
+    "life": 30
    },
-   "price_text": "Ohm",
+   "price_text": "Ohm - 1 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "+1 Demon (Warlock) + 37+ Life",
-   "kw": [
-    "demon"
-   ],
-   "requires": {
-    "life": 37
-   },
-   "price_text": "1-2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Demon (Warlock) + 40+ Life",
+   "name": "+1 Demon Skills (Warlock) + 40+ Life",
    "kw": [
     "demon"
    ],
    "requires": {
     "life": 40
    },
-   "price_text": "3 Jah",
+   "price_text": "1-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Demon (Warlock) + 44+ Life",
-   "kw": [
-    "demon"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "5-6 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Demon (Warlock) + 45+ Life",
+   "name": "+1 Demon Skills (Warlock) + 45 Life",
    "kw": [
     "demon"
    ],
    "requires": {
     "life": 45
    },
-   "price_text": "16 Jah",
+   "price_text": "5-10 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: low"
   },
   {
    "name": "+1 Paladin Combat plain",
@@ -723,9 +481,9 @@
     "paladin"
    ],
    "requires": {},
-   "price_text": "1 Ist",
+   "price_text": "1-2 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
    "name": "+1 Paladin Combat + 12% FHR",
@@ -736,64 +494,12 @@
    "requires": {
     "fhr": 12
    },
-   "price_text": "Lo",
+   "price_text": "1-2 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Paladin Combat + 35+ Life",
-   "kw": [
-    "combat",
-    "paladin"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "Lo - Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Combat + 37+ Life",
-   "kw": [
-    "combat",
-    "paladin"
-   ],
-   "requires": {
-    "life": 37
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Combat + 43+ Life",
-   "kw": [
-    "combat",
-    "paladin"
-   ],
-   "requires": {
-    "life": 43
-   },
-   "price_text": "4 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Combat + 44+ Life",
-   "kw": [
-    "combat",
-    "paladin"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "8 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Combat + 45+ Life",
+   "name": "+1 Paladin Combat + 45 Life",
    "kw": [
     "combat",
     "paladin"
@@ -801,1097 +507,9 @@
    "requires": {
     "life": 45
    },
-   "price_text": "8-10 Jah",
+   "price_text": "25-40 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Offensive Auras plain",
-   "kw": [
-    "offensive"
-   ],
-   "requires": {},
-   "price_text": "4-8 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Offensive Auras + 12% FHR",
-   "kw": [
-    "offensive"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Offensive Auras + 35+ Life",
-   "kw": [
-    "offensive"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Offensive Auras + 40+ Life",
-   "kw": [
-    "offensive"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Offensive Auras + 43+ Life",
-   "kw": [
-    "offensive"
-   ],
-   "requires": {
-    "life": 43
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Defensive Auras plain",
-   "kw": [
-    "defensive"
-   ],
-   "requires": {},
-   "price_text": "3-5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Defensive Auras + 12% FHR",
-   "kw": [
-    "defensive"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Defensive Auras + 38+ Life",
-   "kw": [
-    "defensive"
-   ],
-   "requires": {
-    "life": 38
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Defensive Auras + 42+ Life",
-   "kw": [
-    "defensive"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Paladin Defensive Auras + 45+ Life",
-   "kw": [
-    "defensive"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Combat plain",
-   "kw": [
-    "combat",
-    "barbarian"
-   ],
-   "requires": {},
-   "price_text": "5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Combat + 12% FHR",
-   "kw": [
-    "combat",
-    "barbarian"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "10 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Combat + 35+ Life",
-   "kw": [
-    "combat",
-    "barbarian"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Combat + 40+ Life",
-   "kw": [
-    "combat",
-    "barbarian"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Combat + 43+ Life",
-   "kw": [
-    "combat",
-    "barbarian"
-   ],
-   "requires": {
-    "life": 43
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Combat + 45+ Life",
-   "kw": [
-    "combat",
-    "barbarian"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Masteries plain",
-   "kw": [
-    "masteries"
-   ],
-   "requires": {},
-   "price_text": "3-5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Masteries + 12% FHR",
-   "kw": [
-    "masteries"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Masteries + 39+ Life",
-   "kw": [
-    "masteries"
-   ],
-   "requires": {
-    "life": 39
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Masteries + 42+ Life",
-   "kw": [
-    "masteries"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "Vex",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Masteries + 44+ Life",
-   "kw": [
-    "masteries"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Masteries + 45+ Life",
-   "kw": [
-    "masteries"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Warcries plain",
-   "kw": [
-    "warcries"
-   ],
-   "requires": {},
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Warcries + 12% FHR",
-   "kw": [
-    "warcries"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Vex",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Warcries + 40+ Life",
-   "kw": [
-    "warcries"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Warcries + 41+ Life",
-   "kw": [
-    "warcries"
-   ],
-   "requires": {
-    "life": 41
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Barbarian Warcries + 45+ Life",
-   "kw": [
-    "warcries"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Traps plain",
-   "kw": [
-    "traps"
-   ],
-   "requires": {},
-   "price_text": "10 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Traps + 12% FHR",
-   "kw": [
-    "traps"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Traps + 38+ Life",
-   "kw": [
-    "traps"
-   ],
-   "requires": {
-    "life": 38
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Traps + 44+ Life",
-   "kw": [
-    "traps"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "1.5 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Traps + 45+ Life",
-   "kw": [
-    "traps"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "7 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Shadow Disciplines plain",
-   "kw": [
-    "shadow"
-   ],
-   "requires": {},
-   "price_text": "3-5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Shadow Disciplines + 12% FHR",
-   "kw": [
-    "shadow"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Shadow Disciplines + 37+ Life",
-   "kw": [
-    "shadow"
-   ],
-   "requires": {
-    "life": 37
-   },
-   "price_text": "Vex",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Shadow Disciplines + 40+ Life",
-   "kw": [
-    "shadow"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Shadow Disciplines + 42+ Life",
-   "kw": [
-    "shadow"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Shadow Disciplines + 45+ Life",
-   "kw": [
-    "shadow"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "5 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Martial Arts plain",
-   "kw": [
-    "martial arts"
-   ],
-   "requires": {},
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Martial Arts + 12% FHR",
-   "kw": [
-    "martial arts"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Martial Arts + 36+ Life",
-   "kw": [
-    "martial arts"
-   ],
-   "requires": {
-    "life": 36
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Martial Arts + 38+ Life",
-   "kw": [
-    "martial arts"
-   ],
-   "requires": {
-    "life": 38
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Martial Arts + 44+ Life",
-   "kw": [
-    "martial arts"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Assassin Martial Arts + 45+ Life",
-   "kw": [
-    "martial arts"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "7 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Bow and Crossbow plain",
-   "kw": [
-    "bow and crossbow"
-   ],
-   "requires": {},
-   "price_text": "1-3 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Bow and Crossbow + 12% FHR",
-   "kw": [
-    "bow and crossbow"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Bow and Crossbow + 42+ Life",
-   "kw": [
-    "bow and crossbow"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Passive and Magic plain",
-   "kw": [
-    "passive"
-   ],
-   "requires": {},
-   "price_text": "1-3 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Passive and Magic + 12% FHR",
-   "kw": [
-    "passive"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Passive and Magic + 39+ Life",
-   "kw": [
-    "passive"
-   ],
-   "requires": {
-    "life": 39
-   },
-   "price_text": "Vex",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Passive and Magic + 43+ Life",
-   "kw": [
-    "passive"
-   ],
-   "requires": {
-    "life": 43
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Passive and Magic + 44+ Life",
-   "kw": [
-    "passive"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Passive and Magic + 45+ Life",
-   "kw": [
-    "passive"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Javelin and Spear plain",
-   "kw": [
-    "javelin"
-   ],
-   "requires": {},
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Javelin and Spear + 12% FHR",
-   "kw": [
-    "javelin"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Javelin and Spear + 43+ Life",
-   "kw": [
-    "javelin"
-   ],
-   "requires": {
-    "life": 43
-   },
-   "price_text": "3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Javelin and Spear + 44+ Life",
-   "kw": [
-    "javelin"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "5 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Amazon Javelin and Spear + 45+ Life",
-   "kw": [
-    "javelin"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "13 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Summoning plain",
-   "kw": [
-    "summoning",
-    "druid"
-   ],
-   "requires": {},
-   "price_text": "10 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Summoning + 12% FHR",
-   "kw": [
-    "summoning",
-    "druid"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "10 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Summoning + 45+ Life",
-   "kw": [
-    "summoning",
-    "druid"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Shape Shifting plain",
-   "kw": [
-    "shape"
-   ],
-   "requires": {},
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Shape Shifting + 12% FHR",
-   "kw": [
-    "shape"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "2 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Shape Shifting + 40+ Life",
-   "kw": [
-    "shape"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Shape Shifting + 44+ Life",
-   "kw": [
-    "shape"
-   ],
-   "requires": {
-    "life": 44
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Shape Shifting + 45+ Life",
-   "kw": [
-    "shape"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "6 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Elemental plain",
-   "kw": [
-    "elemental"
-   ],
-   "requires": {},
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Elemental + 12% FHR",
-   "kw": [
-    "elemental"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "2 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Elemental + 35+ Life",
-   "kw": [
-    "elemental"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Elemental + 38+ Life",
-   "kw": [
-    "elemental"
-   ],
-   "requires": {
-    "life": 38
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Elemental + 42+ Life",
-   "kw": [
-    "elemental"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "2 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Druid Elemental + 45+ Life",
-   "kw": [
-    "elemental"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "9 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Curses plain",
-   "kw": [
-    "curses"
-   ],
-   "requires": {},
-   "price_text": "3-5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Curses + 12% FHR",
-   "kw": [
-    "curses"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Curses + 36+ Life",
-   "kw": [
-    "curses"
-   ],
-   "requires": {
-    "life": 36
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Curses + 45+ Life",
-   "kw": [
-    "curses"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Poison and Bone plain",
-   "kw": [
-    "poison and bone"
-   ],
-   "requires": {},
-   "price_text": "3-5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Poison and Bone + 12% FHR",
-   "kw": [
-    "poison and bone"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Poison and Bone + 36+ Life",
-   "kw": [
-    "poison and bone"
-   ],
-   "requires": {
-    "life": 36
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Poison and Bone + 40+ Life",
-   "kw": [
-    "poison and bone"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Poison and Bone + 45+ Life",
-   "kw": [
-    "poison and bone"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "13 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Summoning plain",
-   "kw": [
-    "summoning",
-    "necromancer"
-   ],
-   "requires": {},
-   "price_text": "3-5 PA",
-   "tier_level": 0,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Summoning + 12% FHR",
-   "kw": [
-    "summoning",
-    "necromancer"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Summoning + 43+ Life",
-   "kw": [
-    "summoning",
-    "necromancer"
-   ],
-   "requires": {
-    "life": 43
-   },
-   "price_text": "Lo - Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Necromancer Summoning + 45+ Life",
-   "kw": [
-    "summoning",
-    "necromancer"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire plain",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {},
-   "price_text": "1 Ist",
-   "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire + 12% FHR",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire + 35+ Life",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire + 37+ Life",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 37
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire + 40+ Life",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "1.5 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire + 42+ Life",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 42
-   },
-   "price_text": "3 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Fire + 45+ Life",
-   "kw": [
-    "fire",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 45
-   },
-   "price_text": "8 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
    "name": "+1 Sorceress Lightning plain",
@@ -1900,51 +518,12 @@
     "sorceress"
    ],
    "requires": {},
-   "price_text": "1 Ist",
+   "price_text": "2 Ist - Vex",
    "tier_level": 1,
-   "note": "Traderie 04.12"
+   "note": "confidence: high"
   },
   {
-   "name": "+1 Sorceress Lightning + 12% FHR",
-   "kw": [
-    "lightning",
-    "sorceress"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Lo",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Lightning + 35+ Life",
-   "kw": [
-    "lightning",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 35
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Lightning + 40+ Life",
-   "kw": [
-    "lightning",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 40
-   },
-   "price_text": "2.5 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Lightning + 45+ Life",
+   "name": "+1 Sorceress Lightning + 45 Life",
    "kw": [
     "lightning",
     "sorceress"
@@ -1952,9 +531,9 @@
    "requires": {
     "life": 45
    },
-   "price_text": "10-20 Jah",
+   "price_text": "20-35 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: low"
   },
   {
    "name": "+1 Sorceress Cold plain",
@@ -1963,35 +542,9 @@
     "sorceress"
    ],
    "requires": {},
-   "price_text": "1 Ist",
+   "price_text": "1-2 Ist",
    "tier_level": 1,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Cold + 12% FHR",
-   "kw": [
-    "cold",
-    "sorceress"
-   ],
-   "requires": {
-    "fhr": 12
-   },
-   "price_text": "Ohm",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
-  },
-  {
-   "name": "+1 Sorceress Cold + 39+ Life",
-   "kw": [
-    "cold",
-    "sorceress"
-   ],
-   "requires": {
-    "life": 39
-   },
-   "price_text": "1 Jah",
-   "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
    "name": "+1 Sorceress Cold + 40+ Life",
@@ -2002,43 +555,139 @@
    "requires": {
     "life": 40
    },
-   "price_text": "2 Jah",
+   "price_text": "2-3 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "+1 Sorceress Cold + 44+ Life",
+   "name": "+1 Sorceress Fire plain",
    "kw": [
-    "cold",
+    "fire",
+    "sorceress"
+   ],
+   "requires": {},
+   "price_text": "10-14 PA",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Sorceress Fire + 30+ Life",
+   "kw": [
+    "fire",
     "sorceress"
    ],
    "requires": {
-    "life": 44
+    "life": 30
    },
-   "price_text": "4-5 Jah",
+   "price_text": "Lo - Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "+1 Sorceress Cold + 45+ Life",
+   "name": "+1 Assassin Traps plain",
    "kw": [
-    "cold",
-    "sorceress"
+    "traps"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Assassin Martial Arts + 12% FHR",
+   "kw": [
+    "martial arts"
+   ],
+   "requires": {
+    "fhr": 12
+   },
+   "price_text": "1 Ber",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Amazon Javelin & Spear plain",
+   "kw": [
+    "javelin"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Amazon Javelin & Spear + 45 Life",
+   "kw": [
+    "javelin"
    ],
    "requires": {
     "life": 45
    },
-   "price_text": "9 Jah",
+   "price_text": "12-20 Jah",
    "tier_level": 2,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   },
   {
-   "name": "Skiller plain",
+   "name": "+1 Necromancer Poison & Bone plain",
+   "kw": [
+    "poison and bone"
+   ],
+   "requires": {},
+   "price_text": "1-2 Ist",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Necromancer Poison & Bone + 20+ Life",
+   "kw": [
+    "poison and bone"
+   ],
+   "requires": {
+    "life": 20
+   },
+   "price_text": "Vex - Ohm",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Necromancer Poison & Bone + 45 Life",
+   "kw": [
+    "poison and bone"
+   ],
+   "requires": {
+    "life": 45
+   },
+   "price_text": "3-30 Jah",
+   "tier_level": 2,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Barbarian Warcries plain",
+   "kw": [
+    "warcries"
+   ],
+   "requires": {},
+   "price_text": "10-14 PA",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "+1 Druid Elemental plain",
+   "kw": [
+    "elemental"
+   ],
+   "requires": {},
+   "price_text": "10-14 PA",
+   "tier_level": 1,
+   "note": "confidence: medium"
+  },
+  {
+   "name": "Low-demand Skiller plain",
    "kw": [],
    "requires": {},
-   "price_text": "4-12 PA",
+   "price_text": "3-7 PA",
    "tier_level": 0,
-   "note": "Traderie 04.12"
+   "note": "confidence: medium"
   }
  ]
 }

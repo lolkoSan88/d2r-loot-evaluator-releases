@@ -1,6 +1,6 @@
 {
  "prices": {
-  "date": "2026-12-04",
+  "date": "2026-12-02",
   "files": {
    "demand_nl_sc.json": "d907ad9a70fc54648877ef076f08ec255f08b2979d47986ef3a49f41597d0383",
    "demand_l_sc.json": "76e3bd44e68e7f4171c321e89654fdd35dec63b4913c307944b30a82b48dbf11",
@@ -10,12 +10,12 @@
    "manual_prices.json": "583e2ded51882cd933133c7f3e8c18c6884150156faef14a0a32b716bcecbe88",
    "runes.json": "ca97b82e686ed2219c9e0dc61c3ae289d4810f4e28d0a1aa765710ce58455c66",
    "materials.json": "7494fd9dfb352e192470dde34ffe7efec5a1865a5425a056b1b9e6185c2cf592",
-   "charm_prices.json": "c8c2b4f8489e285efe69a32f5534285b5ee1077474511d98e1b3d5f5ed8016d7",
+   "charm_prices.json": "cb280aebe0a9dafaa8a0a59913fa2c35e91919c24e0f3947b707bb48ba8613a4",
    "jewel_prices.json": "b872fbc4ff3ced3462c208a54ac4691a41eb5155fb1c647a972b68a1e7079ced",
    "jewelry_prices.json": "bb2113bd7c7e06919feaa77613f8f4a6b111a9bc1cb4c9c1ae8985d91961e119",
    "magic_prices.json": "856495b9b10353809ed2416bcb6679d801d1adcc60c42829ac9847b6d48cb392",
    "rare_prices.json": "e80073567ac07178e901c4c09cfd232849ac82db8827faa4d59bd5dad4c8a453",
-   "bases.json": "521eddbc7cbd620177efef6307ca51c8db984497058b776a064a3e8ebfd6f5f7",
+   "bases.json": "1cb41da0ca75241674d63a315a7cb88649d615869dbc4f707875641b746aaa02",
    "grand_charms.json": "c2eea5a86fd5bbdf3e38be8b00dac4b969254bed7a3765bf347443fa98d80d1a",
    "large_charms.json": "516e871caf093f1e9e248d68b0eb0aa2003a5e1e64448799b80474e9726013e8",
    "small_charms.json": "d6807ea818aaa46e2d48f4be5e7b8f8d70364bad57a9be62141c35142bb9958d",
