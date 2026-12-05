@@ -1,5 +1,5 @@
 {
- "_comment": "HR = High Rune value, Jah=3.0, 1 Jah ~ 14 Ist, 1 Ist ~ 14 PA (Perfect Amethyst). Руны Ist и выше - по обменам рун, Lem-Mal и мусорные - по курсам в PA (список Vova). Примерные цены, правь здесь.",
+ "_comment": "HR = High Rune value, 1 Ist = 0.21 hr, 1 Ist ~ 14 PA (Perfect Amethyst). 04.12 (Vova): Jah 14.5 / Ber 13.5 Ist (среднее ChatGPT и Gemini), Cham ~11, Zod ~19; Pul-Ber по правилу куба: руна ~2/3 следующей (Ist 1, Gul 1.54, Vex 2.38, Ohm 3.68, Lo 5.67, Sur 8.75; Mal 0.67, Um 0.44, Pul 0.30). Примерные цены, правь здесь.",
  "runes": [
   {
    "name": "El Rune",
@@ -83,15 +83,15 @@
   },
   {
    "name": "Pul Rune",
-   "hr": 0.0562
+   "hr": 0.063
   },
   {
    "name": "Um Rune",
-   "hr": 0.0675
+   "hr": 0.0924
   },
   {
    "name": "Mal Rune",
-   "hr": 0.0825
+   "hr": 0.1407
   },
   {
    "name": "Ist Rune",
@@ -99,31 +99,31 @@
   },
   {
    "name": "Gul Rune",
-   "hr": 0.27
+   "hr": 0.3234
   },
   {
    "name": "Vex Rune",
-   "hr": 0.45
+   "hr": 0.4998
   },
   {
    "name": "Ohm Rune",
-   "hr": 0.75
+   "hr": 0.7728
   },
   {
    "name": "Lo Rune",
-   "hr": 1.5
+   "hr": 1.1907
   },
   {
    "name": "Sur Rune",
-   "hr": 1.6
+   "hr": 1.8375
   },
   {
    "name": "Ber Rune",
-   "hr": 2.8
+   "hr": 2.835
   },
   {
    "name": "Jah Rune",
-   "hr": 3.0
+   "hr": 3.045
   },
   {
    "name": "Cham Rune",
